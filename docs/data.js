@@ -1,9 +1,9 @@
 /* Generado automaticamente por: python -m src.main site — no editar a mano */
 window.RADAR_DATA = {
  "demo": false,
- "generated_at": "05/12/2026 19:26",
+ "generated_at": "06/12/2026 14:12",
  "currency_symbol": "$",
- "days_tracked": 105,
+ "days_tracked": 106,
  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScsAHXrfNiu9z2OcQXF5wt-Rlc_yNwIxbiXjlQUrDPyGvlyAQ/viewform",
  "items": [
   {
@@ -17,7 +17,7 @@ window.RADAR_DATA = {
    "prev_price": 199.99,
    "target_price": 120.0,
    "min_7d": 199.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 199.99,
    "min_30d_date": "2026-11-10",
    "min_all": 199.99,
@@ -30,10 +30,10 @@ window.RADAR_DATA = {
    "pct_vs_min_all": 0.0,
    "discount_vs_typical": 20.00080003200128,
    "weekly_change": 0.0,
-   "volatility_pct": 7.7439449861208125,
-   "trend": "bajando (-6.3%/sem)",
+   "volatility_pct": 7.90367002827905,
+   "trend": "bajando (-3.4%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 101,
+   "history_days": 102,
    "at_all_time_low": true,
    "triggered": [
     "min_30d",
@@ -42,10 +42,6 @@ window.RADAR_DATA = {
    "score": 100,
    "recommendation": "COMPRAR AHORA",
    "history": [
-    [
-     "2026-08-08",
-     249.99
-    ],
     [
      "2026-08-09",
      249.99
@@ -401,6 +397,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      199.99
+    ],
+    [
+     "2026-12-06",
+     199.99
     ]
    ]
   },
@@ -415,23 +415,23 @@ window.RADAR_DATA = {
    "prev_price": 89.99,
    "target_price": 80.0,
    "min_7d": 89.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 89.99,
    "min_30d_date": "2026-11-27",
    "min_all": 89.99,
    "min_all_date": "2026-11-27",
    "max_all": 99.0,
-   "median_all": 98.995,
-   "list_price": 98.89,
-   "amazon_discount": 9.0,
+   "median_all": 98.99,
+   "list_price": null,
+   "amazon_discount": null,
    "pct_vs_prev": 0.0,
    "pct_vs_min_all": 0.0,
-   "discount_vs_typical": 9.096419011061174,
-   "weekly_change": -0.011111111111116796,
-   "volatility_pct": 3.1122376548076667,
-   "trend": "bajando (-4.9%/sem)",
-   "best_weekday": "Sabado",
-   "history_days": 42,
+   "discount_vs_typical": 9.09182745731892,
+   "weekly_change": 0.0,
+   "volatility_pct": 3.277766759622805,
+   "trend": "bajando (-4.6%/sem)",
+   "best_weekday": "Domingo",
+   "history_days": 43,
    "at_all_time_low": true,
    "triggered": [
     "min_30d",
@@ -607,6 +607,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      89.99
+    ],
+    [
+     "2026-12-06",
+     89.99
     ]
    ]
   },
@@ -621,23 +625,23 @@ window.RADAR_DATA = {
    "prev_price": 89.99,
    "target_price": 80.0,
    "min_7d": 89.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 89.99,
    "min_30d_date": "2026-11-27",
    "min_all": 89.99,
    "min_all_date": "2026-11-27",
    "max_all": 99.0,
-   "median_all": 98.995,
-   "list_price": 98.89,
-   "amazon_discount": 9.0,
+   "median_all": 98.99,
+   "list_price": null,
+   "amazon_discount": null,
    "pct_vs_prev": 0.0,
    "pct_vs_min_all": 0.0,
-   "discount_vs_typical": 9.096419011061174,
-   "weekly_change": -0.011111111111116796,
-   "volatility_pct": 3.1122376548076667,
-   "trend": "bajando (-4.9%/sem)",
-   "best_weekday": "Sabado",
-   "history_days": 42,
+   "discount_vs_typical": 9.09182745731892,
+   "weekly_change": 0.0,
+   "volatility_pct": 3.277766759622805,
+   "trend": "bajando (-4.6%/sem)",
+   "best_weekday": "Domingo",
+   "history_days": 43,
    "at_all_time_low": true,
    "triggered": [
     "min_30d",
@@ -813,6 +817,198 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      89.99
+    ],
+    [
+     "2026-12-06",
+     89.99
+    ]
+   ]
+  },
+  {
+   "asin": "B0DSLHKP4L",
+   "name": "Casio Men's Classic Urban Utility Resin Band Alarm Chronograph G Shock Watch",
+   "url": "https://www.amazon.com/dp/B0DSLHKP4L",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/718dMQBYK8L._AC_SX320_.jpg",
+   "variant": "Gray",
+   "price": 104.95,
+   "prev_price": 104.95,
+   "target_price": 90.0,
+   "min_7d": 104.95,
+   "min_7d_date": "2026-12-05",
+   "min_30d": 104.95,
+   "min_30d_date": "2026-11-13",
+   "min_all": 104.95,
+   "min_all_date": "2026-11-13",
+   "max_all": 111.95,
+   "median_all": 104.95,
+   "list_price": null,
+   "amazon_discount": null,
+   "pct_vs_prev": 0.0,
+   "pct_vs_min_all": 0.0,
+   "discount_vs_typical": 0.0,
+   "weekly_change": 0.0,
+   "volatility_pct": 2.311929912961942,
+   "trend": "estable",
+   "best_weekday": "-",
+   "history_days": 14,
+   "at_all_time_low": true,
+   "triggered": [
+    "min_30d",
+    "min_all_time"
+   ],
+   "score": 85,
+   "recommendation": "COMPRAR AHORA",
+   "history": [
+    [
+     "2026-11-13",
+     104.95
+    ],
+    [
+     "2026-11-14",
+     104.95
+    ],
+    [
+     "2026-11-16",
+     104.95
+    ],
+    [
+     "2026-11-20",
+     104.95
+    ],
+    [
+     "2026-11-21",
+     104.95
+    ],
+    [
+     "2026-11-22",
+     104.95
+    ],
+    [
+     "2026-11-24",
+     104.95
+    ],
+    [
+     "2026-11-25",
+     104.95
+    ],
+    [
+     "2026-11-26",
+     104.95
+    ],
+    [
+     "2026-11-27",
+     111.95
+    ],
+    [
+     "2026-11-28",
+     111.95
+    ],
+    [
+     "2026-11-29",
+     104.95
+    ],
+    [
+     "2026-12-05",
+     104.95
+    ],
+    [
+     "2026-12-06",
+     104.95
+    ]
+   ]
+  },
+  {
+   "asin": "B01HGWCNS6",
+   "name": "Bulova Men's Classic Sutton 21-Jewel Automatic Watch, 42 Hour Power Reserve, Skeleton Dial",
+   "url": "https://www.amazon.com/dp/B01HGWCNS6",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/61Pw1MuskEL._AC_SX320_.jpg",
+   "variant": "Stainless/ Blue Accents",
+   "price": 375.0,
+   "prev_price": 375.0,
+   "target_price": 150.0,
+   "min_7d": 375.0,
+   "min_7d_date": "2026-12-05",
+   "min_30d": 375.0,
+   "min_30d_date": "2026-12-05",
+   "min_all": 375.0,
+   "min_all_date": "2026-12-05",
+   "max_all": 424.5,
+   "median_all": 415.0,
+   "list_price": 695.0,
+   "amazon_discount": 46.0,
+   "pct_vs_prev": 0.0,
+   "pct_vs_min_all": 0.0,
+   "discount_vs_typical": 9.63855421686747,
+   "weekly_change": -9.63855421686747,
+   "volatility_pct": 3.6101148639177483,
+   "trend": "bajando (-3.9%/sem)",
+   "best_weekday": "-",
+   "history_days": 14,
+   "at_all_time_low": true,
+   "triggered": [
+    "min_30d",
+    "min_all_time"
+   ],
+   "score": 85,
+   "recommendation": "COMPRAR AHORA",
+   "history": [
+    [
+     "2026-11-13",
+     415.0
+    ],
+    [
+     "2026-11-14",
+     415.0
+    ],
+    [
+     "2026-11-16",
+     415.0
+    ],
+    [
+     "2026-11-20",
+     415.27
+    ],
+    [
+     "2026-11-21",
+     415.0
+    ],
+    [
+     "2026-11-22",
+     417.37
+    ],
+    [
+     "2026-11-24",
+     424.5
+    ],
+    [
+     "2026-11-25",
+     415.0
+    ],
+    [
+     "2026-11-26",
+     398.87
+    ],
+    [
+     "2026-11-27",
+     415.0
+    ],
+    [
+     "2026-11-28",
+     415.0
+    ],
+    [
+     "2026-11-29",
+     415.0
+    ],
+    [
+     "2026-12-05",
+     375.0
+    ],
+    [
+     "2026-12-06",
+     375.0
     ]
    ]
   },
@@ -839,11 +1035,11 @@ window.RADAR_DATA = {
    "pct_vs_prev": 0.0,
    "pct_vs_min_all": 0.0,
    "discount_vs_typical": 34.00113337111237,
-   "weekly_change": null,
-   "volatility_pct": 7.23412496898905,
-   "trend": "bajando (-70.3%/sem)",
+   "weekly_change": 0.0,
+   "volatility_pct": 8.026143709485927,
+   "trend": "bajando (-47.4%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 87,
+   "history_days": 88,
    "at_all_time_low": true,
    "triggered": [
     "min_all_time"
@@ -1198,494 +1394,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      197.99
-    ]
-   ]
-  },
-  {
-   "asin": "B01HGWCNS6",
-   "name": "Bulova Men's Classic Sutton 21-Jewel Automatic Watch, 42 Hour Power Reserve, Skeleton Dial",
-   "url": "https://www.amazon.com/dp/B01HGWCNS6",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/61Pw1MuskEL._AC_SX320_.jpg",
-   "variant": "Stainless/ Blue Accents",
-   "price": 375.0,
-   "prev_price": 415.0,
-   "target_price": 150.0,
-   "min_7d": 375.0,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 375.0,
-   "min_30d_date": "2026-12-05",
-   "min_all": 375.0,
-   "min_all_date": "2026-12-05",
-   "max_all": 424.5,
-   "median_all": 415.0,
-   "list_price": 695.0,
-   "amazon_discount": 46.0,
-   "pct_vs_prev": -9.63855421686747,
-   "pct_vs_min_all": 0.0,
-   "discount_vs_typical": 9.63855421686747,
-   "weekly_change": -9.63855421686747,
-   "volatility_pct": 2.8644839218606863,
-   "trend": "bajando (-2.6%/sem)",
-   "best_weekday": "-",
-   "history_days": 13,
-   "at_all_time_low": false,
-   "triggered": [
-    "min_30d",
-    "daily_drop"
-   ],
-   "score": 55,
-   "recommendation": "MONITOREAR",
-   "history": [
-    [
-     "2026-11-13",
-     415.0
-    ],
-    [
-     "2026-11-14",
-     415.0
-    ],
-    [
-     "2026-11-16",
-     415.0
-    ],
-    [
-     "2026-11-20",
-     415.27
-    ],
-    [
-     "2026-11-21",
-     415.0
-    ],
-    [
-     "2026-11-22",
-     417.37
-    ],
-    [
-     "2026-11-24",
-     424.5
-    ],
-    [
-     "2026-11-25",
-     415.0
-    ],
-    [
-     "2026-11-26",
-     398.87
-    ],
-    [
-     "2026-11-27",
-     415.0
-    ],
-    [
-     "2026-11-28",
-     415.0
-    ],
-    [
-     "2026-11-29",
-     415.0
-    ],
-    [
-     "2026-12-05",
-     375.0
-    ]
-   ]
-  },
-  {
-   "asin": "B01LZU0GYY",
-   "name": "A|X Armani Exchange Men's Watch, Three-Hand Stainless Steel Watch for Men",
-   "url": "https://www.amazon.com/dp/B01LZU0GYY",
-   "category": "armani-exchange",
-   "image": "https://m.media-amazon.com/images/I/81MbAnH96vL._AC_SX320_.jpg",
-   "variant": "Black/Black Set",
-   "price": 123.73,
-   "prev_price": 164.5,
-   "target_price": 80.0,
-   "min_7d": 123.73,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 123.73,
-   "min_30d_date": "2026-12-05",
-   "min_all": 110.8,
-   "min_all_date": "2026-10-07",
-   "max_all": 164.5,
-   "median_all": 116.68,
-   "list_price": 235.0,
-   "amazon_discount": 47.0,
-   "pct_vs_prev": -24.78419452887538,
-   "pct_vs_min_all": 11.669675090252714,
-   "discount_vs_typical": -6.042166609530337,
-   "weekly_change": -24.78419452887538,
-   "volatility_pct": 13.594556734750112,
-   "trend": "estable",
-   "best_weekday": "Jueves",
-   "history_days": 98,
-   "at_all_time_low": false,
-   "triggered": [
-    "min_30d",
-    "daily_drop"
-   ],
-   "score": 40,
-   "recommendation": "MONITOREAR",
-   "history": [
-    [
-     "2026-07-30",
-     123.48
-    ],
-    [
-     "2026-07-31",
-     123.48
-    ],
-    [
-     "2026-08-01",
-     144.17
-    ],
-    [
-     "2026-08-02",
-     137.34
-    ],
-    [
-     "2026-08-04",
-     111.7
-    ],
-    [
-     "2026-08-06",
-     111.7
-    ],
-    [
-     "2026-08-07",
-     111.7
-    ],
-    [
-     "2026-08-08",
-     117.05
-    ],
-    [
-     "2026-08-09",
-     117.02
-    ],
-    [
-     "2026-08-10",
-     116.91
-    ],
-    [
-     "2026-08-11",
-     116.81
-    ],
-    [
-     "2026-08-14",
-     116.68
-    ],
-    [
-     "2026-08-17",
-     116.68
-    ],
-    [
-     "2026-08-18",
-     116.68
-    ],
-    [
-     "2026-08-19",
-     116.68
-    ],
-    [
-     "2026-08-20",
-     116.68
-    ],
-    [
-     "2026-08-24",
-     116.68
-    ],
-    [
-     "2026-08-25",
-     116.68
-    ],
-    [
-     "2026-08-26",
-     116.68
-    ],
-    [
-     "2026-08-27",
-     116.68
-    ],
-    [
-     "2026-08-28",
-     116.68
-    ],
-    [
-     "2026-08-29",
-     116.68
-    ],
-    [
-     "2026-08-30",
-     116.68
-    ],
-    [
-     "2026-08-31",
-     116.68
-    ],
-    [
-     "2026-09-01",
-     116.68
-    ],
-    [
-     "2026-09-02",
-     116.68
-    ],
-    [
-     "2026-09-03",
-     116.68
-    ],
-    [
-     "2026-09-04",
-     116.68
-    ],
-    [
-     "2026-09-05",
-     116.68
-    ],
-    [
-     "2026-09-06",
-     116.68
-    ],
-    [
-     "2026-09-07",
-     116.68
-    ],
-    [
-     "2026-09-08",
-     116.68
-    ],
-    [
-     "2026-09-09",
-     116.68
-    ],
-    [
-     "2026-09-10",
-     116.68
-    ],
-    [
-     "2026-09-11",
-     116.68
-    ],
-    [
-     "2026-09-12",
-     116.68
-    ],
-    [
-     "2026-09-13",
-     116.68
-    ],
-    [
-     "2026-09-14",
-     116.68
-    ],
-    [
-     "2026-09-15",
-     116.68
-    ],
-    [
-     "2026-09-18",
-     116.68
-    ],
-    [
-     "2026-09-19",
-     116.68
-    ],
-    [
-     "2026-09-20",
-     116.68
-    ],
-    [
-     "2026-09-21",
-     116.68
-    ],
-    [
-     "2026-09-22",
-     116.68
-    ],
-    [
-     "2026-09-23",
-     116.68
-    ],
-    [
-     "2026-09-24",
-     116.68
-    ],
-    [
-     "2026-09-25",
-     116.68
-    ],
-    [
-     "2026-09-27",
-     116.68
-    ],
-    [
-     "2026-09-28",
-     116.68
-    ],
-    [
-     "2026-09-29",
-     116.68
-    ],
-    [
-     "2026-09-30",
-     116.68
-    ],
-    [
-     "2026-10-01",
-     116.68
-    ],
-    [
-     "2026-10-02",
-     116.68
-    ],
-    [
-     "2026-10-03",
-     116.68
-    ],
-    [
-     "2026-10-05",
-     116.68
-    ],
-    [
-     "2026-10-06",
-     116.68
-    ],
-    [
-     "2026-10-07",
-     110.8
-    ],
-    [
-     "2026-10-08",
-     110.8
-    ],
-    [
-     "2026-10-09",
-     110.8
-    ],
-    [
-     "2026-10-10",
-     110.8
-    ],
-    [
-     "2026-10-11",
-     110.8
-    ],
-    [
-     "2026-10-13",
-     116.67
-    ],
-    [
-     "2026-10-14",
-     138.95
-    ],
-    [
-     "2026-10-16",
-     138.95
-    ],
-    [
-     "2026-10-18",
-     138.95
-    ],
-    [
-     "2026-10-19",
-     138.95
-    ],
-    [
-     "2026-10-20",
-     138.95
-    ],
-    [
-     "2026-10-23",
-     138.95
-    ],
-    [
-     "2026-10-24",
-     138.95
-    ],
-    [
-     "2026-10-26",
-     138.95
-    ],
-    [
-     "2026-10-27",
-     138.95
-    ],
-    [
-     "2026-11-04",
-     125.67
-    ],
-    [
-     "2026-11-05",
-     125.68
-    ],
-    [
-     "2026-11-06",
-     138.95
-    ],
-    [
-     "2026-11-07",
-     138.95
-    ],
-    [
-     "2026-11-10",
-     164.5
-    ],
-    [
-     "2026-11-13",
-     164.5
-    ],
-    [
-     "2026-11-14",
-     164.5
-    ],
-    [
-     "2026-11-16",
-     164.5
-    ],
-    [
-     "2026-11-17",
-     138.95
-    ],
-    [
-     "2026-11-20",
-     164.5
-    ],
-    [
-     "2026-11-21",
-     164.5
-    ],
-    [
-     "2026-11-22",
-     164.5
-    ],
-    [
-     "2026-11-24",
-     164.5
-    ],
-    [
-     "2026-11-25",
-     164.5
-    ],
-    [
-     "2026-11-26",
-     164.5
-    ],
-    [
-     "2026-11-27",
-     164.5
-    ],
-    [
-     "2026-11-28",
-     164.5
-    ],
-    [
-     "2026-11-29",
-     164.5
     ],
     [
-     "2026-12-05",
-     123.73
+     "2026-12-06",
+     197.99
     ]
    ]
   },
@@ -1697,7 +1409,7 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/718mXyGH9OL._AC_SX320_.jpg",
    "variant": "",
    "price": 198.0,
-   "prev_price": 199.0,
+   "prev_price": 198.0,
    "target_price": 150.0,
    "min_7d": 198.0,
    "min_7d_date": "2026-12-05",
@@ -1708,15 +1420,15 @@ window.RADAR_DATA = {
    "max_all": 231.19,
    "median_all": 199.0,
    "list_price": null,
-   "amazon_discount": 16.0,
-   "pct_vs_prev": -0.5025125628140703,
+   "amazon_discount": 15.0,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 1.5384615384615385,
    "discount_vs_typical": 0.5025125628140703,
-   "weekly_change": -14.356157273238463,
-   "volatility_pct": 4.630703888934746,
-   "trend": "subiendo (+3.5%/sem)",
+   "weekly_change": -0.5025125628140703,
+   "volatility_pct": 4.615154373620733,
+   "trend": "subiendo (+2.6%/sem)",
    "best_weekday": "Lunes",
-   "history_days": 90,
+   "history_days": 91,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -1724,10 +1436,6 @@ window.RADAR_DATA = {
    "score": 40,
    "recommendation": "MONITOREAR",
    "history": [
-    [
-     "2026-07-31",
-     213.09
-    ],
     [
      "2026-08-01",
      213.09
@@ -2083,95 +1791,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      198.0
-    ]
-   ]
-  },
-  {
-   "asin": "B0DSLHKP4L",
-   "name": "Casio Men's Classic Urban Utility Resin Band Alarm Chronograph G Shock Watch",
-   "url": "https://www.amazon.com/dp/B0DSLHKP4L",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/718dMQBYK8L._AC_SX320_.jpg",
-   "variant": "Gray",
-   "price": 104.95,
-   "prev_price": 104.95,
-   "target_price": 90.0,
-   "min_7d": 104.95,
-   "min_7d_date": "2026-11-29",
-   "min_30d": 104.95,
-   "min_30d_date": "2026-11-13",
-   "min_all": 104.95,
-   "min_all_date": "2026-11-13",
-   "max_all": 111.95,
-   "median_all": 104.95,
-   "list_price": null,
-   "amazon_discount": null,
-   "pct_vs_prev": 0.0,
-   "pct_vs_min_all": 0.0,
-   "discount_vs_typical": 0.0,
-   "weekly_change": -6.252791424743188,
-   "volatility_pct": 2.382044496591142,
-   "trend": "subiendo (+1.8%/sem)",
-   "best_weekday": "-",
-   "history_days": 13,
-   "at_all_time_low": false,
-   "triggered": [
-    "min_30d"
-   ],
-   "score": 40,
-   "recommendation": "MONITOREAR",
-   "history": [
-    [
-     "2026-11-13",
-     104.95
     ],
     [
-     "2026-11-14",
-     104.95
-    ],
-    [
-     "2026-11-16",
-     104.95
-    ],
-    [
-     "2026-11-20",
-     104.95
-    ],
-    [
-     "2026-11-21",
-     104.95
-    ],
-    [
-     "2026-11-22",
-     104.95
-    ],
-    [
-     "2026-11-24",
-     104.95
-    ],
-    [
-     "2026-11-25",
-     104.95
-    ],
-    [
-     "2026-11-26",
-     104.95
-    ],
-    [
-     "2026-11-27",
-     111.95
-    ],
-    [
-     "2026-11-28",
-     111.95
-    ],
-    [
-     "2026-11-29",
-     104.95
-    ],
-    [
-     "2026-12-05",
-     104.95
+     "2026-12-06",
+     198.0
     ]
    ]
   },
@@ -2182,27 +1805,27 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/71Y59DTmzmL._AC_SX320_.jpg",
    "variant": "Silver/Blue",
-   "price": 99.99,
-   "prev_price": 103.95,
+   "price": 99.24,
+   "prev_price": 99.99,
    "target_price": 90.0,
-   "min_7d": 99.99,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 99.99,
-   "min_30d_date": "2026-12-05",
-   "min_all": 99.99,
-   "min_all_date": "2026-12-05",
+   "min_7d": 99.24,
+   "min_7d_date": "2026-12-06",
+   "min_30d": 99.24,
+   "min_30d_date": "2026-12-06",
+   "min_all": 99.24,
+   "min_all_date": "2026-12-06",
    "max_all": 137.12,
    "median_all": 103.95,
    "list_price": 180.0,
-   "amazon_discount": 44.0,
-   "pct_vs_prev": -3.809523809523817,
+   "amazon_discount": 45.0,
+   "pct_vs_prev": -0.7500750075007502,
    "pct_vs_min_all": 0.0,
-   "discount_vs_typical": 3.809523809523817,
-   "weekly_change": -3.809523809523817,
-   "volatility_pct": 9.113793481201448,
-   "trend": "bajando (-11.1%/sem)",
+   "discount_vs_typical": 4.5310245310245385,
+   "weekly_change": -4.5310245310245385,
+   "volatility_pct": 8.984022209721722,
+   "trend": "bajando (-10.4%/sem)",
    "best_weekday": "-",
-   "history_days": 11,
+   "history_days": 12,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -2253,6 +1876,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      99.99
+    ],
+    [
+     "2026-12-06",
+     99.24
     ]
    ]
   },
@@ -2263,27 +1890,27 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/71Y59DTmzmL._AC_SX320_.jpg",
    "variant": "Silver/Blue",
-   "price": 99.99,
-   "prev_price": 103.95,
+   "price": 99.24,
+   "prev_price": 99.99,
    "target_price": 90.0,
-   "min_7d": 99.99,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 99.99,
-   "min_30d_date": "2026-12-05",
-   "min_all": 99.99,
-   "min_all_date": "2026-12-05",
+   "min_7d": 99.24,
+   "min_7d_date": "2026-12-06",
+   "min_30d": 99.24,
+   "min_30d_date": "2026-12-06",
+   "min_all": 99.24,
+   "min_all_date": "2026-12-06",
    "max_all": 137.12,
    "median_all": 103.95,
    "list_price": 180.0,
-   "amazon_discount": 44.0,
-   "pct_vs_prev": -3.809523809523817,
+   "amazon_discount": 45.0,
+   "pct_vs_prev": -0.7500750075007502,
    "pct_vs_min_all": 0.0,
-   "discount_vs_typical": 3.809523809523817,
-   "weekly_change": -3.809523809523817,
-   "volatility_pct": 9.113793481201448,
-   "trend": "bajando (-11.1%/sem)",
+   "discount_vs_typical": 4.5310245310245385,
+   "weekly_change": -4.5310245310245385,
+   "volatility_pct": 8.984022209721722,
+   "trend": "bajando (-10.4%/sem)",
    "best_weekday": "-",
-   "history_days": 11,
+   "history_days": 12,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -2334,6 +1961,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      99.99
+    ],
+    [
+     "2026-12-06",
+     99.24
     ]
    ]
   },
@@ -2345,26 +1976,26 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71ZigWUCF8L._AC_SX320_.jpg",
    "variant": "Brown Leather/Silver/Cream",
    "price": 103.03,
-   "prev_price": 103.02,
+   "prev_price": 103.03,
    "target_price": 90.0,
-   "min_7d": 103.02,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 103.03,
+   "min_7d_date": "2026-12-05",
    "min_30d": 102.9,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 96.41,
    "min_all_date": "2026-08-02",
    "max_all": 195.0,
    "median_all": 107.1,
    "list_price": 195.0,
    "amazon_discount": 47.0,
-   "pct_vs_prev": 0.009706853038249967,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 6.866507623690493,
    "discount_vs_typical": 3.800186741363206,
    "weekly_change": 0.009706853038249967,
-   "volatility_pct": 18.909645084839788,
+   "volatility_pct": 18.86633879625807,
    "trend": "estable",
    "best_weekday": "Viernes",
-   "history_days": 98,
+   "history_days": 99,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -2372,10 +2003,6 @@ window.RADAR_DATA = {
    "score": 33,
    "recommendation": "MONITOREAR",
    "history": [
-    [
-     "2026-08-06",
-     107.1
-    ],
     [
      "2026-08-07",
      107.1
@@ -2731,6 +2358,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      103.03
+    ],
+    [
+     "2026-12-06",
+     103.03
     ]
    ]
   },
@@ -2742,7 +2373,7 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71ZBNhI+VgL._AC_SX320_.jpg",
    "variant": "Gunmetal",
    "price": 277.86,
-   "prev_price": 286.11,
+   "prev_price": 277.86,
    "target_price": 150.0,
    "min_7d": 277.86,
    "min_7d_date": "2026-12-05",
@@ -2754,14 +2385,14 @@ window.RADAR_DATA = {
    "median_all": 315.0,
    "list_price": 315.0,
    "amazon_discount": 12.0,
-   "pct_vs_prev": -2.883506343713956,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 49.50766747376918,
    "discount_vs_typical": 11.790476190476186,
    "weekly_change": -2.883506343713956,
-   "volatility_pct": 9.320873550530054,
-   "trend": "bajando (-7.2%/sem)",
+   "volatility_pct": 9.310394469785827,
+   "trend": "bajando (-7.7%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 96,
+   "history_days": 97,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -2769,10 +2400,6 @@ window.RADAR_DATA = {
    "score": 33,
    "recommendation": "MONITOREAR",
    "history": [
-    [
-     "2026-08-06",
-     315.0
-    ],
     [
      "2026-08-07",
      315.0
@@ -3128,6 +2755,407 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      277.86
+    ],
+    [
+     "2026-12-06",
+     277.86
+    ]
+   ]
+  },
+  {
+   "asin": "B01LZU0GYY",
+   "name": "A|X Armani Exchange Men's Watch, Three-Hand Stainless Steel Watch for Men",
+   "url": "https://www.amazon.com/dp/B01LZU0GYY",
+   "category": "armani-exchange",
+   "image": "https://m.media-amazon.com/images/I/81MbAnH96vL._AC_SX320_.jpg",
+   "variant": "Black/Black Set",
+   "price": 123.73,
+   "prev_price": 123.73,
+   "target_price": 80.0,
+   "min_7d": 123.73,
+   "min_7d_date": "2026-12-05",
+   "min_30d": 123.73,
+   "min_30d_date": "2026-12-05",
+   "min_all": 110.8,
+   "min_all_date": "2026-10-07",
+   "max_all": 164.5,
+   "median_all": 116.68,
+   "list_price": 235.0,
+   "amazon_discount": 47.0,
+   "pct_vs_prev": 0.0,
+   "pct_vs_min_all": 11.669675090252714,
+   "discount_vs_typical": -6.042166609530337,
+   "weekly_change": -24.78419452887538,
+   "volatility_pct": 13.53479435037865,
+   "trend": "bajando (-3.6%/sem)",
+   "best_weekday": "Jueves",
+   "history_days": 99,
+   "at_all_time_low": false,
+   "triggered": [
+    "min_30d"
+   ],
+   "score": 25,
+   "recommendation": "ESPERAR",
+   "history": [
+    [
+     "2026-07-31",
+     123.48
+    ],
+    [
+     "2026-08-01",
+     144.17
+    ],
+    [
+     "2026-08-02",
+     137.34
+    ],
+    [
+     "2026-08-04",
+     111.7
+    ],
+    [
+     "2026-08-06",
+     111.7
+    ],
+    [
+     "2026-08-07",
+     111.7
+    ],
+    [
+     "2026-08-08",
+     117.05
+    ],
+    [
+     "2026-08-09",
+     117.02
+    ],
+    [
+     "2026-08-10",
+     116.91
+    ],
+    [
+     "2026-08-11",
+     116.81
+    ],
+    [
+     "2026-08-14",
+     116.68
+    ],
+    [
+     "2026-08-17",
+     116.68
+    ],
+    [
+     "2026-08-18",
+     116.68
+    ],
+    [
+     "2026-08-19",
+     116.68
+    ],
+    [
+     "2026-08-20",
+     116.68
+    ],
+    [
+     "2026-08-24",
+     116.68
+    ],
+    [
+     "2026-08-25",
+     116.68
+    ],
+    [
+     "2026-08-26",
+     116.68
+    ],
+    [
+     "2026-08-27",
+     116.68
+    ],
+    [
+     "2026-08-28",
+     116.68
+    ],
+    [
+     "2026-08-29",
+     116.68
+    ],
+    [
+     "2026-08-30",
+     116.68
+    ],
+    [
+     "2026-08-31",
+     116.68
+    ],
+    [
+     "2026-09-01",
+     116.68
+    ],
+    [
+     "2026-09-02",
+     116.68
+    ],
+    [
+     "2026-09-03",
+     116.68
+    ],
+    [
+     "2026-09-04",
+     116.68
+    ],
+    [
+     "2026-09-05",
+     116.68
+    ],
+    [
+     "2026-09-06",
+     116.68
+    ],
+    [
+     "2026-09-07",
+     116.68
+    ],
+    [
+     "2026-09-08",
+     116.68
+    ],
+    [
+     "2026-09-09",
+     116.68
+    ],
+    [
+     "2026-09-10",
+     116.68
+    ],
+    [
+     "2026-09-11",
+     116.68
+    ],
+    [
+     "2026-09-12",
+     116.68
+    ],
+    [
+     "2026-09-13",
+     116.68
+    ],
+    [
+     "2026-09-14",
+     116.68
+    ],
+    [
+     "2026-09-15",
+     116.68
+    ],
+    [
+     "2026-09-18",
+     116.68
+    ],
+    [
+     "2026-09-19",
+     116.68
+    ],
+    [
+     "2026-09-20",
+     116.68
+    ],
+    [
+     "2026-09-21",
+     116.68
+    ],
+    [
+     "2026-09-22",
+     116.68
+    ],
+    [
+     "2026-09-23",
+     116.68
+    ],
+    [
+     "2026-09-24",
+     116.68
+    ],
+    [
+     "2026-09-25",
+     116.68
+    ],
+    [
+     "2026-09-27",
+     116.68
+    ],
+    [
+     "2026-09-28",
+     116.68
+    ],
+    [
+     "2026-09-29",
+     116.68
+    ],
+    [
+     "2026-09-30",
+     116.68
+    ],
+    [
+     "2026-10-01",
+     116.68
+    ],
+    [
+     "2026-10-02",
+     116.68
+    ],
+    [
+     "2026-10-03",
+     116.68
+    ],
+    [
+     "2026-10-05",
+     116.68
+    ],
+    [
+     "2026-10-06",
+     116.68
+    ],
+    [
+     "2026-10-07",
+     110.8
+    ],
+    [
+     "2026-10-08",
+     110.8
+    ],
+    [
+     "2026-10-09",
+     110.8
+    ],
+    [
+     "2026-10-10",
+     110.8
+    ],
+    [
+     "2026-10-11",
+     110.8
+    ],
+    [
+     "2026-10-13",
+     116.67
+    ],
+    [
+     "2026-10-14",
+     138.95
+    ],
+    [
+     "2026-10-16",
+     138.95
+    ],
+    [
+     "2026-10-18",
+     138.95
+    ],
+    [
+     "2026-10-19",
+     138.95
+    ],
+    [
+     "2026-10-20",
+     138.95
+    ],
+    [
+     "2026-10-23",
+     138.95
+    ],
+    [
+     "2026-10-24",
+     138.95
+    ],
+    [
+     "2026-10-26",
+     138.95
+    ],
+    [
+     "2026-10-27",
+     138.95
+    ],
+    [
+     "2026-11-04",
+     125.67
+    ],
+    [
+     "2026-11-05",
+     125.68
+    ],
+    [
+     "2026-11-06",
+     138.95
+    ],
+    [
+     "2026-11-07",
+     138.95
+    ],
+    [
+     "2026-11-10",
+     164.5
+    ],
+    [
+     "2026-11-13",
+     164.5
+    ],
+    [
+     "2026-11-14",
+     164.5
+    ],
+    [
+     "2026-11-16",
+     164.5
+    ],
+    [
+     "2026-11-17",
+     138.95
+    ],
+    [
+     "2026-11-20",
+     164.5
+    ],
+    [
+     "2026-11-21",
+     164.5
+    ],
+    [
+     "2026-11-22",
+     164.5
+    ],
+    [
+     "2026-11-24",
+     164.5
+    ],
+    [
+     "2026-11-25",
+     164.5
+    ],
+    [
+     "2026-11-26",
+     164.5
+    ],
+    [
+     "2026-11-27",
+     164.5
+    ],
+    [
+     "2026-11-28",
+     164.5
+    ],
+    [
+     "2026-11-29",
+     164.5
+    ],
+    [
+     "2026-12-05",
+     123.73
+    ],
+    [
+     "2026-12-06",
+     123.73
     ]
    ]
   },
@@ -3142,9 +3170,9 @@ window.RADAR_DATA = {
    "prev_price": 144.8,
    "target_price": 100.0,
    "min_7d": 144.8,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 144.8,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 105.2,
    "min_all_date": "2026-08-11",
    "max_all": 181.0,
@@ -3155,10 +3183,10 @@ window.RADAR_DATA = {
    "pct_vs_min_all": 37.642585551330804,
    "discount_vs_typical": 0.0,
    "weekly_change": 0.0,
-   "volatility_pct": 16.18360700651207,
+   "volatility_pct": 16.110229280009666,
    "trend": "estable",
    "best_weekday": "Miercoles",
-   "history_days": 100,
+   "history_days": 101,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -3166,10 +3194,6 @@ window.RADAR_DATA = {
    "score": 25,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-07",
-     181.0
-    ],
     [
      "2026-08-08",
      181.0
@@ -3525,6 +3549,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      144.8
+    ],
+    [
+     "2026-12-06",
+     144.8
     ]
    ]
   },
@@ -3539,7 +3567,7 @@ window.RADAR_DATA = {
    "prev_price": 124.8,
    "target_price": 100.0,
    "min_7d": 124.8,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 124.8,
    "min_30d_date": "2026-11-16",
    "min_all": 69.99,
@@ -3552,10 +3580,10 @@ window.RADAR_DATA = {
    "pct_vs_min_all": 78.31118731247322,
    "discount_vs_typical": 0.0,
    "weekly_change": 0.0,
-   "volatility_pct": 19.989033534409337,
+   "volatility_pct": 19.840479149579544,
    "trend": "estable",
    "best_weekday": "Sabado",
-   "history_days": 55,
+   "history_days": 56,
    "at_all_time_low": false,
    "triggered": [
     "min_30d"
@@ -3782,6 +3810,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      124.8
+    ],
+    [
+     "2026-12-06",
+     124.8
     ]
    ]
   },
@@ -3793,10 +3825,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71azJtuvoAL._AC_SX320_.jpg",
    "variant": "Black/Black Leather",
    "price": 127.5,
-   "prev_price": 120.0,
+   "prev_price": 127.5,
    "target_price": 80.0,
-   "min_7d": 120.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 127.5,
+   "min_7d_date": "2026-12-05",
    "min_30d": 120.0,
    "min_30d_date": "2026-11-21",
    "min_all": 120.0,
@@ -3805,23 +3837,19 @@ window.RADAR_DATA = {
    "median_all": 183.6,
    "list_price": 240.0,
    "amazon_discount": 47.0,
-   "pct_vs_prev": 6.25,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 6.25,
    "discount_vs_typical": 30.555555555555554,
    "weekly_change": 6.25,
-   "volatility_pct": 27.29282802359907,
-   "trend": "bajando (-41.8%/sem)",
+   "volatility_pct": 27.43389720399528,
+   "trend": "bajando (-40.5%/sem)",
    "best_weekday": "Martes",
-   "history_days": 98,
+   "history_days": 99,
    "at_all_time_low": false,
    "triggered": [],
    "score": 23,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-30",
-     135.0
-    ],
     [
      "2026-07-31",
      135.0
@@ -4177,6 +4205,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      127.5
+    ],
+    [
+     "2026-12-06",
+     127.5
     ]
    ]
   },
@@ -4188,10 +4220,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71sA4EaqqCL._AC_SX320_.jpg",
    "variant": "Silver Tone/Silver Tone/Blue",
    "price": 120.4,
-   "prev_price": 118.99,
+   "prev_price": 120.4,
    "target_price": 100.0,
-   "min_7d": 118.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 120.4,
+   "min_7d_date": "2026-12-05",
    "min_30d": 118.99,
    "min_30d_date": "2026-11-21",
    "min_all": 118.99,
@@ -4200,23 +4232,19 @@ window.RADAR_DATA = {
    "median_all": 140.0,
    "list_price": 140.0,
    "amazon_discount": 14.0,
-   "pct_vs_prev": 1.1849735271871675,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 1.1849735271871675,
    "discount_vs_typical": 13.999999999999996,
    "weekly_change": 1.1849735271871675,
-   "volatility_pct": 4.699122236417132,
-   "trend": "bajando (-10.5%/sem)",
-   "best_weekday": "Sabado",
-   "history_days": 97,
+   "volatility_pct": 4.832208148315635,
+   "trend": "bajando (-9.9%/sem)",
+   "best_weekday": "Domingo",
+   "history_days": 98,
    "at_all_time_low": false,
    "triggered": [],
    "score": 23,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-02",
-     140.0
-    ],
     [
      "2026-08-04",
      140.0
@@ -4572,484 +4600,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      120.4
-    ]
-   ]
-  },
-  {
-   "asin": "B0DT8K8J2Z",
-   "name": "Fossil Men's Watch, Townsman Automatic Stainless Steel Watch for Men",
-   "url": "https://www.amazon.com/dp/B0DT8K8J2Z",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/81PBPWhLyBL._AC_SX320_.jpg",
-   "variant": "Brown Leather/Silver/Blue / 44MM",
-   "price": 232.3,
-   "prev_price": 248.33,
-   "target_price": 120.0,
-   "min_7d": 232.3,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 154.35,
-   "min_30d_date": "2026-11-10",
-   "min_all": 154.35,
-   "min_all_date": "2026-08-01",
-   "max_all": 280.0,
-   "median_all": 271.97,
-   "list_price": 280.0,
-   "amazon_discount": 17.0,
-   "pct_vs_prev": -6.455120202955744,
-   "pct_vs_min_all": 50.50210560414643,
-   "discount_vs_typical": 14.58616759201383,
-   "weekly_change": -3.224462589568397,
-   "volatility_pct": 11.57803156356211,
-   "trend": "subiendo (+10.5%/sem)",
-   "best_weekday": "Sabado",
-   "history_days": 96,
-   "at_all_time_low": false,
-   "triggered": [
-    "daily_drop"
-   ],
-   "score": 23,
-   "recommendation": "ESPERAR",
-   "history": [
-    [
-     "2026-08-01",
-     154.35
-    ],
-    [
-     "2026-08-02",
-     271.97
-    ],
-    [
-     "2026-08-04",
-     271.97
-    ],
-    [
-     "2026-08-06",
-     274.98
-    ],
-    [
-     "2026-08-07",
-     274.98
-    ],
-    [
-     "2026-08-08",
-     274.98
-    ],
-    [
-     "2026-08-09",
-     271.97
-    ],
-    [
-     "2026-08-10",
-     271.97
-    ],
-    [
-     "2026-08-11",
-     271.97
-    ],
-    [
-     "2026-08-12",
-     271.97
-    ],
-    [
-     "2026-08-13",
-     271.97
-    ],
-    [
-     "2026-08-14",
-     271.97
-    ],
-    [
-     "2026-08-17",
-     271.97
-    ],
-    [
-     "2026-08-18",
-     271.97
-    ],
-    [
-     "2026-08-19",
-     271.97
-    ],
-    [
-     "2026-08-20",
-     271.97
-    ],
-    [
-     "2026-08-21",
-     271.97
-    ],
-    [
-     "2026-08-22",
-     280.0
-    ],
-    [
-     "2026-08-23",
-     280.0
-    ],
-    [
-     "2026-08-24",
-     280.0
-    ],
-    [
-     "2026-08-25",
-     280.0
-    ],
-    [
-     "2026-08-26",
-     280.0
-    ],
-    [
-     "2026-08-27",
-     280.0
-    ],
-    [
-     "2026-08-28",
-     280.0
-    ],
-    [
-     "2026-08-29",
-     280.0
-    ],
-    [
-     "2026-08-30",
-     280.0
-    ],
-    [
-     "2026-08-31",
-     280.0
-    ],
-    [
-     "2026-09-01",
-     280.0
-    ],
-    [
-     "2026-09-02",
-     280.0
-    ],
-    [
-     "2026-09-06",
-     274.98
-    ],
-    [
-     "2026-09-08",
-     280.0
-    ],
-    [
-     "2026-09-09",
-     280.0
-    ],
-    [
-     "2026-09-10",
-     280.0
-    ],
-    [
-     "2026-09-11",
-     280.0
-    ],
-    [
-     "2026-09-12",
-     280.0
-    ],
-    [
-     "2026-09-13",
-     275.25
-    ],
-    [
-     "2026-09-14",
-     280.0
-    ],
-    [
-     "2026-09-15",
-     280.0
-    ],
-    [
-     "2026-09-16",
-     280.0
-    ],
-    [
-     "2026-09-18",
-     154.35
-    ],
-    [
-     "2026-09-19",
-     269.96
-    ],
-    [
-     "2026-09-20",
-     269.96
-    ],
-    [
-     "2026-09-21",
-     266.94
-    ],
-    [
-     "2026-09-22",
-     264.98
-    ],
-    [
-     "2026-09-23",
-     264.66
-    ],
-    [
-     "2026-09-24",
-     263.48
-    ],
-    [
-     "2026-09-25",
-     262.1
-    ],
-    [
-     "2026-09-27",
-     264.98
-    ],
-    [
-     "2026-09-28",
-     264.98
-    ],
-    [
-     "2026-09-29",
-     264.98
-    ],
-    [
-     "2026-09-30",
-     273.63
-    ],
-    [
-     "2026-10-01",
-     273.63
-    ],
-    [
-     "2026-10-02",
-     273.63
-    ],
-    [
-     "2026-10-03",
-     273.63
-    ],
-    [
-     "2026-10-05",
-     270.22
-    ],
-    [
-     "2026-10-06",
-     270.22
-    ],
-    [
-     "2026-10-07",
-     270.22
-    ],
-    [
-     "2026-10-08",
-     270.22
-    ],
-    [
-     "2026-10-09",
-     270.22
-    ],
-    [
-     "2026-10-10",
-     270.22
-    ],
-    [
-     "2026-10-11",
-     270.22
-    ],
-    [
-     "2026-10-13",
-     277.04
-    ],
-    [
-     "2026-10-14",
-     277.04
-    ],
-    [
-     "2026-10-16",
-     268.63
-    ],
-    [
-     "2026-10-18",
-     268.63
-    ],
-    [
-     "2026-10-19",
-     268.63
-    ],
-    [
-     "2026-10-20",
-     262.71
-    ],
-    [
-     "2026-10-23",
-     274.01
-    ],
-    [
-     "2026-10-24",
-     277.99
-    ],
-    [
-     "2026-10-26",
-     275.73
-    ],
-    [
-     "2026-10-27",
-     275.73
-    ],
-    [
-     "2026-11-04",
-     250.0
-    ],
-    [
-     "2026-11-05",
-     250.0
-    ],
-    [
-     "2026-11-06",
-     250.0
-    ],
-    [
-     "2026-11-07",
-     250.0
-    ],
-    [
-     "2026-11-10",
-     154.35
-    ],
-    [
-     "2026-11-13",
-     154.35
-    ],
-    [
-     "2026-11-14",
-     154.35
-    ],
-    [
-     "2026-11-16",
-     154.35
-    ],
-    [
-     "2026-11-17",
-     250.0
-    ],
-    [
-     "2026-11-20",
-     236.66
-    ],
-    [
-     "2026-11-21",
-     236.66
-    ],
-    [
-     "2026-11-22",
-     236.66
-    ],
-    [
-     "2026-11-24",
-     234.66
-    ],
-    [
-     "2026-11-25",
-     234.66
-    ],
-    [
-     "2026-11-26",
-     243.45
-    ],
-    [
-     "2026-11-27",
-     240.04
-    ],
-    [
-     "2026-11-28",
-     240.04
-    ],
-    [
-     "2026-11-29",
-     248.33
-    ],
-    [
-     "2026-12-05",
-     232.3
-    ]
-   ]
-  },
-  {
-   "asin": "B093THFRXG",
-   "name": "G-Shock Men's GBD200 Square Case Watch Black",
-   "url": "https://www.amazon.com/dp/B093THFRXG",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/61cn-miWbKL._AC_SX320_.jpg",
-   "variant": "",
-   "price": 132.28,
-   "prev_price": 149.0,
-   "target_price": 90.0,
-   "min_7d": 132.28,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 123.49,
-   "min_30d_date": "2026-11-14",
-   "min_all": 123.49,
-   "min_all_date": "2026-11-14",
-   "max_all": 149.0,
-   "median_all": 139.99,
-   "list_price": null,
-   "amazon_discount": null,
-   "pct_vs_prev": -11.221476510067113,
-   "pct_vs_min_all": 7.117985261964536,
-   "discount_vs_typical": 5.507536252589476,
-   "weekly_change": -8.10059747116854,
-   "volatility_pct": 4.994508003625215,
-   "trend": "subiendo (+4.4%/sem)",
-   "best_weekday": "-",
-   "history_days": 11,
-   "at_all_time_low": false,
-   "triggered": [
-    "daily_drop"
-   ],
-   "score": 23,
-   "recommendation": "ESPERAR",
-   "history": [
-    [
-     "2026-11-13",
-     139.99
-    ],
-    [
-     "2026-11-14",
-     123.49
-    ],
-    [
-     "2026-11-16",
-     139.99
-    ],
-    [
-     "2026-11-22",
-     139.0
-    ],
-    [
-     "2026-11-24",
-     139.0
-    ],
-    [
-     "2026-11-25",
-     139.0
-    ],
-    [
-     "2026-11-26",
-     149.0
-    ],
-    [
-     "2026-11-27",
-     144.99
-    ],
-    [
-     "2026-11-28",
-     143.94
-    ],
-    [
-     "2026-11-29",
-     149.0
     ],
     [
-     "2026-12-05",
-     132.28
+     "2026-12-06",
+     120.4
     ]
    ]
   },
@@ -5061,10 +4615,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71u-vxNaDlL._AC_SX320_.jpg",
    "variant": "45MM / Black Bracelet",
    "price": 83.85,
-   "prev_price": 81.11,
+   "prev_price": 83.85,
    "target_price": 60.0,
-   "min_7d": 81.11,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 83.85,
+   "min_7d_date": "2026-12-05",
    "min_30d": 81.11,
    "min_30d_date": "2026-11-20",
    "min_all": 80.31,
@@ -5073,14 +4627,14 @@ window.RADAR_DATA = {
    "median_all": 103.79,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 3.378128467513247,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 4.407919312663419,
    "discount_vs_typical": 19.211870122362473,
    "weekly_change": 3.378128467513247,
-   "volatility_pct": 12.079082232976653,
-   "trend": "bajando (-12.9%/sem)",
+   "volatility_pct": 12.171811081920609,
+   "trend": "bajando (-11.0%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 44,
+   "history_days": 45,
    "at_all_time_low": false,
    "triggered": [],
    "score": 16,
@@ -5261,6 +4815,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      83.85
+    ],
+    [
+     "2026-12-06",
+     83.85
     ]
    ]
   },
@@ -5272,10 +4830,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71u-vxNaDlL._AC_SX320_.jpg",
    "variant": "45MM / Black Bracelet",
    "price": 83.85,
-   "prev_price": 81.11,
+   "prev_price": 83.85,
    "target_price": 60.0,
-   "min_7d": 81.11,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 83.85,
+   "min_7d_date": "2026-12-05",
    "min_30d": 81.11,
    "min_30d_date": "2026-11-20",
    "min_all": 80.31,
@@ -5284,14 +4842,14 @@ window.RADAR_DATA = {
    "median_all": 103.79,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 3.378128467513247,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 4.407919312663419,
    "discount_vs_typical": 19.211870122362473,
    "weekly_change": 3.378128467513247,
-   "volatility_pct": 12.079082232976653,
-   "trend": "bajando (-12.9%/sem)",
+   "volatility_pct": 12.171811081920609,
+   "trend": "bajando (-11.0%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 44,
+   "history_days": 45,
    "at_all_time_low": false,
    "triggered": [],
    "score": 16,
@@ -5472,401 +5030,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      83.85
-    ]
-   ]
-  },
-  {
-   "asin": "B08YZF4NP4",
-   "name": "Guess Men's GW0G Series| Analog Trend Watch| Polycarbonate Case| Silicone Bracelet | 50M W",
-   "url": "https://www.amazon.com/dp/B08YZF4NP4",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/51VoK1NF3KL._AC_SX320_.jpg",
-   "variant": "Black/Black/Silver",
-   "price": 98.0,
-   "prev_price": 84.44,
-   "target_price": 80.0,
-   "min_7d": 84.44,
-   "min_7d_date": "2026-11-29",
-   "min_30d": 84.0,
-   "min_30d_date": "2026-11-21",
-   "min_all": 84.0,
-   "min_all_date": "2026-11-21",
-   "max_all": 140.0,
-   "median_all": 129.5,
-   "list_price": 140.0,
-   "amazon_discount": 30.0,
-   "pct_vs_prev": 16.058739933680723,
-   "pct_vs_min_all": 16.666666666666664,
-   "discount_vs_typical": 24.324324324324326,
-   "weekly_change": 16.058739933680723,
-   "volatility_pct": 15.531766781288493,
-   "trend": "bajando (-23.3%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 102,
-   "at_all_time_low": false,
-   "triggered": [],
-   "score": 15,
-   "recommendation": "ESPERAR",
-   "history": [
-    [
-     "2026-08-04",
-     119.0
-    ],
-    [
-     "2026-08-06",
-     140.0
-    ],
-    [
-     "2026-08-07",
-     140.0
-    ],
-    [
-     "2026-08-08",
-     140.0
-    ],
-    [
-     "2026-08-09",
-     140.0
-    ],
-    [
-     "2026-08-10",
-     140.0
-    ],
-    [
-     "2026-08-11",
-     140.0
-    ],
-    [
-     "2026-08-13",
-     112.0
-    ],
-    [
-     "2026-08-14",
-     112.0
-    ],
-    [
-     "2026-08-17",
-     112.0
-    ],
-    [
-     "2026-08-18",
-     112.0
-    ],
-    [
-     "2026-08-19",
-     112.0
-    ],
-    [
-     "2026-08-20",
-     112.0
-    ],
-    [
-     "2026-08-21",
-     112.0
-    ],
-    [
-     "2026-08-22",
-     112.0
-    ],
-    [
-     "2026-08-23",
-     112.0
-    ],
-    [
-     "2026-08-24",
-     112.0
-    ],
-    [
-     "2026-08-25",
-     112.0
-    ],
-    [
-     "2026-08-26",
-     140.0
-    ],
-    [
-     "2026-08-27",
-     140.0
-    ],
-    [
-     "2026-08-28",
-     140.0
-    ],
-    [
-     "2026-08-29",
-     140.0
-    ],
-    [
-     "2026-08-30",
-     140.0
-    ],
-    [
-     "2026-08-31",
-     140.0
-    ],
-    [
-     "2026-09-01",
-     140.0
-    ],
-    [
-     "2026-09-02",
-     140.0
-    ],
-    [
-     "2026-09-03",
-     140.0
-    ],
-    [
-     "2026-09-04",
-     140.0
-    ],
-    [
-     "2026-09-05",
-     140.0
-    ],
-    [
-     "2026-09-06",
-     140.0
-    ],
-    [
-     "2026-09-07",
-     140.0
-    ],
-    [
-     "2026-09-08",
-     140.0
-    ],
-    [
-     "2026-09-09",
-     140.0
-    ],
-    [
-     "2026-09-10",
-     140.0
-    ],
-    [
-     "2026-09-11",
-     140.0
-    ],
-    [
-     "2026-09-12",
-     140.0
-    ],
-    [
-     "2026-09-13",
-     140.0
-    ],
-    [
-     "2026-09-14",
-     140.0
-    ],
-    [
-     "2026-09-15",
-     140.0
-    ],
-    [
-     "2026-09-18",
-     107.1
-    ],
-    [
-     "2026-09-19",
-     107.1
-    ],
-    [
-     "2026-09-20",
-     107.1
-    ],
-    [
-     "2026-09-21",
-     107.1
-    ],
-    [
-     "2026-09-22",
-     107.1
-    ],
-    [
-     "2026-09-23",
-     107.1
-    ],
-    [
-     "2026-09-24",
-     107.1
-    ],
-    [
-     "2026-09-25",
-     107.1
-    ],
-    [
-     "2026-09-27",
-     107.1
-    ],
-    [
-     "2026-09-28",
-     107.1
-    ],
-    [
-     "2026-09-29",
-     140.0
-    ],
-    [
-     "2026-09-30",
-     140.0
-    ],
-    [
-     "2026-10-01",
-     140.0
-    ],
-    [
-     "2026-10-02",
-     140.0
-    ],
-    [
-     "2026-10-03",
-     140.0
-    ],
-    [
-     "2026-10-05",
-     140.0
-    ],
-    [
-     "2026-10-06",
-     140.0
-    ],
-    [
-     "2026-10-07",
-     140.0
-    ],
-    [
-     "2026-10-08",
-     140.0
-    ],
-    [
-     "2026-10-09",
-     140.0
-    ],
-    [
-     "2026-10-10",
-     140.0
-    ],
-    [
-     "2026-10-11",
-     140.0
-    ],
-    [
-     "2026-10-13",
-     140.0
-    ],
-    [
-     "2026-10-14",
-     140.0
-    ],
-    [
-     "2026-10-16",
-     105.0
-    ],
-    [
-     "2026-10-18",
-     105.0
-    ],
-    [
-     "2026-10-19",
-     105.0
-    ],
-    [
-     "2026-10-20",
-     105.0
-    ],
-    [
-     "2026-10-23",
-     105.0
-    ],
-    [
-     "2026-10-24",
-     105.0
-    ],
-    [
-     "2026-10-26",
-     98.0
-    ],
-    [
-     "2026-10-27",
-     98.0
-    ],
-    [
-     "2026-11-04",
-     98.0
-    ],
-    [
-     "2026-11-05",
-     140.0
-    ],
-    [
-     "2026-11-06",
-     140.0
-    ],
-    [
-     "2026-11-07",
-     140.0
-    ],
-    [
-     "2026-11-10",
-     140.0
-    ],
-    [
-     "2026-11-13",
-     140.0
-    ],
-    [
-     "2026-11-14",
-     98.0
-    ],
-    [
-     "2026-11-16",
-     98.0
-    ],
-    [
-     "2026-11-17",
-     140.0
-    ],
-    [
-     "2026-11-20",
-     89.41
-    ],
-    [
-     "2026-11-21",
-     84.0
-    ],
-    [
-     "2026-11-22",
-     98.0
-    ],
-    [
-     "2026-11-24",
-     98.0
-    ],
-    [
-     "2026-11-25",
-     98.0
-    ],
-    [
-     "2026-11-26",
-     86.91
-    ],
-    [
-     "2026-11-27",
-     86.91
-    ],
-    [
-     "2026-11-28",
-     84.44
-    ],
-    [
-     "2026-11-29",
-     84.44
     ],
     [
-     "2026-12-05",
-     98.0
+     "2026-12-06",
+     83.85
     ]
    ]
   },
@@ -5878,10 +5045,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/61SD9rUOSKL._AC_SX320_.jpg",
    "variant": "Pr5731 - Silver Frosted",
    "price": 239.99,
-   "prev_price": 212.99,
+   "prev_price": 239.99,
    "target_price": 120.0,
-   "min_7d": 212.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 239.99,
+   "min_7d_date": "2026-12-05",
    "min_30d": 212.99,
    "min_30d_date": "2026-11-20",
    "min_all": 212.99,
@@ -5890,23 +5057,19 @@ window.RADAR_DATA = {
    "median_all": 299.99,
    "list_price": 299.99,
    "amazon_discount": 20.0,
-   "pct_vs_prev": 12.676651485985257,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 12.676651485985257,
    "discount_vs_typical": 20.00066668888963,
    "weekly_change": 12.676651485985257,
-   "volatility_pct": 9.858422337250365,
-   "trend": "bajando (-12.0%/sem)",
+   "volatility_pct": 9.96024158042068,
+   "trend": "bajando (-7.2%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 101,
+   "history_days": 102,
    "at_all_time_low": false,
    "triggered": [],
    "score": 15,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-08",
-     299.99
-    ],
     [
      "2026-08-09",
      299.99
@@ -6262,798 +5425,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      239.99
-    ]
-   ]
-  },
-  {
-   "asin": "B016Q1BZQO",
-   "name": "Armani Exchange A|X Stainless Steel Chronograph Watch for Men",
-   "url": "https://www.amazon.com/dp/B016Q1BZQO",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/71zU+ScoDdL._AC_SX320_.jpg",
-   "variant": "Black/Black Silicone",
-   "price": 114.75,
-   "prev_price": 150.0,
-   "target_price": 90.0,
-   "min_7d": 114.75,
-   "min_7d_date": "2026-12-05",
-   "min_30d": 99.34,
-   "min_30d_date": "2026-11-06",
-   "min_all": 86.78,
-   "min_all_date": "2026-08-27",
-   "max_all": 150.0,
-   "median_all": 88.01,
-   "list_price": 150.0,
-   "amazon_discount": 24.0,
-   "pct_vs_prev": -23.5,
-   "pct_vs_min_all": 32.23092878543443,
-   "discount_vs_typical": -30.382911032837168,
-   "weekly_change": -23.5,
-   "volatility_pct": 19.02777758960411,
-   "trend": "subiendo (+15.0%/sem)",
-   "best_weekday": "Lunes",
-   "history_days": 96,
-   "at_all_time_low": false,
-   "triggered": [
-    "daily_drop"
-   ],
-   "score": 15,
-   "recommendation": "ESPERAR",
-   "history": [
-    [
-     "2026-08-02",
-     101.95
-    ],
-    [
-     "2026-08-04",
-     101.95
-    ],
-    [
-     "2026-08-06",
-     101.95
-    ],
-    [
-     "2026-08-07",
-     87.63
-    ],
-    [
-     "2026-08-08",
-     87.55
-    ],
-    [
-     "2026-08-09",
-     87.55
-    ],
-    [
-     "2026-08-10",
-     87.52
-    ],
-    [
-     "2026-08-11",
-     87.48
-    ],
-    [
-     "2026-08-12",
-     87.48
-    ],
-    [
-     "2026-08-13",
-     87.42
-    ],
-    [
-     "2026-08-14",
-     87.38
-    ],
-    [
-     "2026-08-17",
-     87.11
-    ],
-    [
-     "2026-08-18",
-     87.05
-    ],
-    [
-     "2026-08-19",
-     87.05
-    ],
-    [
-     "2026-08-20",
-     86.95
-    ],
-    [
-     "2026-08-21",
-     86.79
-    ],
-    [
-     "2026-08-22",
-     86.79
-    ],
-    [
-     "2026-08-23",
-     86.79
-    ],
-    [
-     "2026-08-24",
-     86.79
-    ],
-    [
-     "2026-08-27",
-     86.78
-    ],
-    [
-     "2026-08-28",
-     86.79
-    ],
-    [
-     "2026-08-29",
-     86.78
-    ],
-    [
-     "2026-08-30",
-     86.78
-    ],
-    [
-     "2026-08-31",
-     86.79
-    ],
-    [
-     "2026-09-01",
-     86.78
-    ],
-    [
-     "2026-09-02",
-     86.79
-    ],
-    [
-     "2026-09-03",
-     86.79
-    ],
-    [
-     "2026-09-04",
-     86.79
-    ],
-    [
-     "2026-09-05",
-     86.79
-    ],
-    [
-     "2026-09-06",
-     86.78
-    ],
-    [
-     "2026-09-07",
-     86.79
-    ],
-    [
-     "2026-09-08",
-     95.05
-    ],
-    [
-     "2026-09-09",
-     87.27
-    ],
-    [
-     "2026-09-10",
-     87.27
-    ],
-    [
-     "2026-09-11",
-     92.4
-    ],
-    [
-     "2026-09-12",
-     92.4
-    ],
-    [
-     "2026-09-13",
-     101.95
-    ],
-    [
-     "2026-09-14",
-     101.95
-    ],
-    [
-     "2026-09-15",
-     101.95
-    ],
-    [
-     "2026-09-16",
-     101.95
-    ],
-    [
-     "2026-09-17",
-     87.7
-    ],
-    [
-     "2026-09-18",
-     101.95
-    ],
-    [
-     "2026-09-19",
-     101.95
-    ],
-    [
-     "2026-09-20",
-     87.7
-    ],
-    [
-     "2026-09-21",
-     87.71
-    ],
-    [
-     "2026-09-22",
-     101.95
-    ],
-    [
-     "2026-09-23",
-     101.95
-    ],
-    [
-     "2026-09-24",
-     87.78
-    ],
-    [
-     "2026-09-25",
-     87.81
-    ],
-    [
-     "2026-09-27",
-     87.85
-    ],
-    [
-     "2026-09-28",
-     87.85
-    ],
-    [
-     "2026-09-29",
-     87.88
-    ],
-    [
-     "2026-09-30",
-     87.86
-    ],
-    [
-     "2026-10-01",
-     87.9
-    ],
-    [
-     "2026-10-02",
-     87.94
-    ],
-    [
-     "2026-10-03",
-     87.96
-    ],
-    [
-     "2026-10-05",
-     87.98
-    ],
-    [
-     "2026-10-06",
-     88.01
-    ],
-    [
-     "2026-10-07",
-     88.01
-    ],
-    [
-     "2026-10-08",
-     88.03
-    ],
-    [
-     "2026-10-09",
-     88.06
-    ],
-    [
-     "2026-10-10",
-     88.07
-    ],
-    [
-     "2026-10-11",
-     88.13
-    ],
-    [
-     "2026-10-13",
-     88.18
-    ],
-    [
-     "2026-10-14",
-     88.29
-    ],
-    [
-     "2026-10-16",
-     88.54
-    ],
-    [
-     "2026-10-18",
-     88.74
-    ],
-    [
-     "2026-10-19",
-     88.74
-    ],
-    [
-     "2026-10-20",
-     88.76
-    ],
-    [
-     "2026-10-23",
-     89.4
-    ],
-    [
-     "2026-10-24",
-     89.5
-    ],
-    [
-     "2026-10-26",
-     101.95
-    ],
-    [
-     "2026-10-27",
-     101.95
-    ],
-    [
-     "2026-11-04",
-     101.95
-    ],
-    [
-     "2026-11-05",
-     90.54
-    ],
-    [
-     "2026-11-06",
-     99.34
-    ],
-    [
-     "2026-11-07",
-     100.96
-    ],
-    [
-     "2026-11-13",
-     121.94
-    ],
-    [
-     "2026-11-14",
-     101.95
-    ],
-    [
-     "2026-11-16",
-     126.63
-    ],
-    [
-     "2026-11-20",
-     150.0
-    ],
-    [
-     "2026-11-21",
-     150.0
-    ],
-    [
-     "2026-11-22",
-     150.0
-    ],
-    [
-     "2026-11-24",
-     150.0
-    ],
-    [
-     "2026-11-25",
-     150.0
-    ],
-    [
-     "2026-11-26",
-     150.0
-    ],
-    [
-     "2026-11-27",
-     150.0
-    ],
-    [
-     "2026-11-28",
-     150.0
-    ],
-    [
-     "2026-11-29",
-     150.0
-    ],
-    [
-     "2026-12-05",
-     114.75
-    ]
-   ]
-  },
-  {
-   "asin": "B00LO7WHM2",
-   "name": "Armani Exchange A|X Chronograph Men's Watch, Stainless Steel Analog Watch for Men",
-   "url": "https://www.amazon.com/dp/B00LO7WHM2",
-   "category": "",
-   "image": "https://m.media-amazon.com/images/I/71OU1BoiSFL._AC_SX320_.jpg",
-   "variant": "Black/Gold Rivet",
-   "price": 229.5,
-   "prev_price": 135.0,
-   "target_price": 120.0,
-   "min_7d": 135.0,
-   "min_7d_date": "2026-11-29",
-   "min_30d": 135.0,
-   "min_30d_date": "2026-11-20",
-   "min_all": 135.0,
-   "min_all_date": "2026-11-20",
-   "max_all": 300.0,
-   "median_all": 288.53,
-   "list_price": 300.0,
-   "amazon_discount": 24.0,
-   "pct_vs_prev": 70.0,
-   "pct_vs_min_all": 70.0,
-   "discount_vs_typical": 20.458877759678362,
-   "weekly_change": 70.0,
-   "volatility_pct": 21.81669427276397,
-   "trend": "bajando (-41.4%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 95,
-   "at_all_time_low": false,
-   "triggered": [],
-   "score": 15,
-   "recommendation": "ESPERAR",
-   "history": [
-    [
-     "2026-08-04",
-     292.41
-    ],
-    [
-     "2026-08-06",
-     292.41
-    ],
-    [
-     "2026-08-07",
-     292.41
-    ],
-    [
-     "2026-08-08",
-     297.87
-    ],
-    [
-     "2026-08-09",
-     297.87
-    ],
-    [
-     "2026-08-10",
-     297.87
-    ],
-    [
-     "2026-08-11",
-     297.87
-    ],
-    [
-     "2026-08-12",
-     297.87
-    ],
-    [
-     "2026-08-13",
-     297.87
-    ],
-    [
-     "2026-08-14",
-     240.0
-    ],
-    [
-     "2026-08-17",
-     240.0
-    ],
-    [
-     "2026-08-18",
-     240.0
-    ],
-    [
-     "2026-08-19",
-     240.0
-    ],
-    [
-     "2026-08-20",
-     240.0
-    ],
-    [
-     "2026-08-21",
-     240.0
-    ],
-    [
-     "2026-08-22",
-     240.0
-    ],
-    [
-     "2026-08-23",
-     240.0
-    ],
-    [
-     "2026-08-24",
-     240.0
-    ],
-    [
-     "2026-08-25",
-     237.31
-    ],
-    [
-     "2026-08-26",
-     298.21
-    ],
-    [
-     "2026-08-27",
-     298.21
-    ],
-    [
-     "2026-08-28",
-     297.97
-    ],
-    [
-     "2026-08-29",
-     299.05
-    ],
-    [
-     "2026-08-30",
-     299.05
-    ],
-    [
-     "2026-08-31",
-     299.05
-    ],
-    [
-     "2026-09-01",
-     299.05
-    ],
-    [
-     "2026-09-02",
-     300.0
-    ],
-    [
-     "2026-09-03",
-     300.0
-    ],
-    [
-     "2026-09-04",
-     300.0
-    ],
-    [
-     "2026-09-05",
-     300.0
-    ],
-    [
-     "2026-09-06",
-     300.0
-    ],
-    [
-     "2026-09-07",
-     300.0
-    ],
-    [
-     "2026-09-08",
-     300.0
-    ],
-    [
-     "2026-09-09",
-     300.0
-    ],
-    [
-     "2026-09-10",
-     300.0
-    ],
-    [
-     "2026-09-11",
-     300.0
-    ],
-    [
-     "2026-09-12",
-     300.0
-    ],
-    [
-     "2026-09-13",
-     300.0
-    ],
-    [
-     "2026-09-14",
-     300.0
-    ],
-    [
-     "2026-09-15",
-     300.0
-    ],
-    [
-     "2026-09-16",
-     300.0
-    ],
-    [
-     "2026-09-17",
-     298.42
-    ],
-    [
-     "2026-09-18",
-     298.42
-    ],
-    [
-     "2026-09-19",
-     298.42
-    ],
-    [
-     "2026-09-20",
-     298.42
-    ],
-    [
-     "2026-09-21",
-     298.42
-    ],
-    [
-     "2026-09-22",
-     298.42
-    ],
-    [
-     "2026-09-23",
-     298.33
-    ],
-    [
-     "2026-09-24",
-     298.33
-    ],
-    [
-     "2026-09-27",
-     229.5
-    ],
-    [
-     "2026-09-28",
-     229.5
-    ],
-    [
-     "2026-09-29",
-     229.5
-    ],
-    [
-     "2026-09-30",
-     229.5
-    ],
-    [
-     "2026-10-01",
-     229.5
-    ],
-    [
-     "2026-10-02",
-     229.5
-    ],
-    [
-     "2026-10-03",
-     229.5
-    ],
-    [
-     "2026-10-05",
-     229.5
-    ],
-    [
-     "2026-10-06",
-     229.5
-    ],
-    [
-     "2026-10-07",
-     229.5
-    ],
-    [
-     "2026-10-08",
-     229.5
-    ],
-    [
-     "2026-10-09",
-     229.5
-    ],
-    [
-     "2026-10-10",
-     229.5
-    ],
-    [
-     "2026-10-11",
-     229.5
-    ],
-    [
-     "2026-10-13",
-     229.5
-    ],
-    [
-     "2026-10-14",
-     229.5
-    ],
-    [
-     "2026-10-16",
-     229.5
-    ],
-    [
-     "2026-10-18",
-     229.5
-    ],
-    [
-     "2026-10-19",
-     229.5
-    ],
-    [
-     "2026-10-20",
-     229.5
-    ],
-    [
-     "2026-10-23",
-     229.5
-    ],
-    [
-     "2026-10-24",
-     229.5
-    ],
-    [
-     "2026-10-26",
-     293.65
-    ],
-    [
-     "2026-10-27",
-     293.85
-    ],
-    [
-     "2026-11-04",
-     289.54
-    ],
-    [
-     "2026-11-05",
-     289.54
-    ],
-    [
-     "2026-11-06",
-     289.59
-    ],
-    [
-     "2026-11-07",
-     289.47
-    ],
-    [
-     "2026-11-13",
-     288.53
-    ],
-    [
-     "2026-11-14",
-     288.53
-    ],
-    [
-     "2026-11-16",
-     289.05
-    ],
-    [
-     "2026-11-20",
-     135.0
-    ],
-    [
-     "2026-11-21",
-     135.0
-    ],
-    [
-     "2026-11-22",
-     135.0
-    ],
-    [
-     "2026-11-24",
-     135.0
-    ],
-    [
-     "2026-11-25",
-     135.0
-    ],
-    [
-     "2026-11-26",
-     135.0
-    ],
-    [
-     "2026-11-27",
-     135.0
-    ],
-    [
-     "2026-11-28",
-     135.0
-    ],
-    [
-     "2026-11-29",
-     135.0
     ],
     [
-     "2026-12-05",
-     229.5
+     "2026-12-06",
+     239.99
     ]
    ]
   },
@@ -7065,10 +5440,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/712gwCCidxL._AC_SX320_.jpg",
    "variant": "Silver/Black",
    "price": 113.83,
-   "prev_price": 98.96,
+   "prev_price": 113.83,
    "target_price": 80.0,
-   "min_7d": 98.96,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 113.83,
+   "min_7d_date": "2026-12-05",
    "min_30d": 98.96,
    "min_30d_date": "2026-11-24",
    "min_all": 98.96,
@@ -7077,23 +5452,19 @@ window.RADAR_DATA = {
    "median_all": 127.95,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 15.026273241713831,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 15.026273241713831,
    "discount_vs_typical": 11.035560765924192,
    "weekly_change": 15.026273241713831,
-   "volatility_pct": 22.720698218497024,
-   "trend": "bajando (-10.1%/sem)",
+   "volatility_pct": 22.74028654091154,
+   "trend": "bajando (-8.1%/sem)",
    "best_weekday": "Jueves",
-   "history_days": 97,
+   "history_days": 98,
    "at_all_time_low": false,
    "triggered": [],
    "score": 8,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-29",
-     127.95
-    ],
     [
      "2026-07-30",
      127.95
@@ -7449,6 +5820,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      113.83
+    ],
+    [
+     "2026-12-06",
+     113.83
     ]
    ]
   },
@@ -7459,11 +5834,11 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/51DVEqPQcSL._AC_SX320_.jpg",
    "variant": "Blue / Gray",
-   "price": 97.8,
+   "price": 96.82,
    "prev_price": 97.8,
    "target_price": 80.0,
-   "min_7d": 97.8,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 96.82,
+   "min_7d_date": "2026-12-06",
    "min_30d": 95.54,
    "min_30d_date": "2026-11-07",
    "min_all": 94.6,
@@ -7472,23 +5847,19 @@ window.RADAR_DATA = {
    "median_all": 97.97,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 0.0,
-   "pct_vs_min_all": 3.3826638477801296,
-   "discount_vs_typical": 0.173522506889866,
-   "weekly_change": 0.0,
-   "volatility_pct": 0.9605672248902625,
+   "pct_vs_prev": -1.0020449897750552,
+   "pct_vs_min_all": 2.346723044397462,
+   "discount_vs_typical": 1.1738287230784992,
+   "weekly_change": -1.0020449897750552,
+   "volatility_pct": 0.958970796142935,
    "trend": "estable",
    "best_weekday": "Sabado",
-   "history_days": 101,
+   "history_days": 102,
    "at_all_time_low": false,
    "triggered": [],
    "score": 8,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-02",
-     97.99
-    ],
     [
      "2026-08-04",
      97.99
@@ -7844,6 +6215,405 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      97.8
+    ],
+    [
+     "2026-12-06",
+     96.82
+    ]
+   ]
+  },
+  {
+   "asin": "B08YZF4NP4",
+   "name": "Guess Men's GW0G Series| Analog Trend Watch| Polycarbonate Case| Silicone Bracelet | 50M W",
+   "url": "https://www.amazon.com/dp/B08YZF4NP4",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/51VoK1NF3KL._AC_SX320_.jpg",
+   "variant": "Black/Black/Silver",
+   "price": 98.0,
+   "prev_price": 98.0,
+   "target_price": 80.0,
+   "min_7d": 98.0,
+   "min_7d_date": "2026-12-05",
+   "min_30d": 84.0,
+   "min_30d_date": "2026-11-21",
+   "min_all": 84.0,
+   "min_all_date": "2026-11-21",
+   "max_all": 140.0,
+   "median_all": 119.0,
+   "list_price": 140.0,
+   "amazon_discount": 30.0,
+   "pct_vs_prev": 0.0,
+   "pct_vs_min_all": 16.666666666666664,
+   "discount_vs_typical": 17.647058823529413,
+   "weekly_change": 16.058739933680723,
+   "volatility_pct": 15.606298953404496,
+   "trend": "bajando (-19.9%/sem)",
+   "best_weekday": "Domingo",
+   "history_days": 103,
+   "at_all_time_low": false,
+   "triggered": [],
+   "score": 8,
+   "recommendation": "ESPERAR",
+   "history": [
+    [
+     "2026-08-06",
+     140.0
+    ],
+    [
+     "2026-08-07",
+     140.0
+    ],
+    [
+     "2026-08-08",
+     140.0
+    ],
+    [
+     "2026-08-09",
+     140.0
+    ],
+    [
+     "2026-08-10",
+     140.0
+    ],
+    [
+     "2026-08-11",
+     140.0
+    ],
+    [
+     "2026-08-13",
+     112.0
+    ],
+    [
+     "2026-08-14",
+     112.0
+    ],
+    [
+     "2026-08-17",
+     112.0
+    ],
+    [
+     "2026-08-18",
+     112.0
+    ],
+    [
+     "2026-08-19",
+     112.0
+    ],
+    [
+     "2026-08-20",
+     112.0
+    ],
+    [
+     "2026-08-21",
+     112.0
+    ],
+    [
+     "2026-08-22",
+     112.0
+    ],
+    [
+     "2026-08-23",
+     112.0
+    ],
+    [
+     "2026-08-24",
+     112.0
+    ],
+    [
+     "2026-08-25",
+     112.0
+    ],
+    [
+     "2026-08-26",
+     140.0
+    ],
+    [
+     "2026-08-27",
+     140.0
+    ],
+    [
+     "2026-08-28",
+     140.0
+    ],
+    [
+     "2026-08-29",
+     140.0
+    ],
+    [
+     "2026-08-30",
+     140.0
+    ],
+    [
+     "2026-08-31",
+     140.0
+    ],
+    [
+     "2026-09-01",
+     140.0
+    ],
+    [
+     "2026-09-02",
+     140.0
+    ],
+    [
+     "2026-09-03",
+     140.0
+    ],
+    [
+     "2026-09-04",
+     140.0
+    ],
+    [
+     "2026-09-05",
+     140.0
+    ],
+    [
+     "2026-09-06",
+     140.0
+    ],
+    [
+     "2026-09-07",
+     140.0
+    ],
+    [
+     "2026-09-08",
+     140.0
+    ],
+    [
+     "2026-09-09",
+     140.0
+    ],
+    [
+     "2026-09-10",
+     140.0
+    ],
+    [
+     "2026-09-11",
+     140.0
+    ],
+    [
+     "2026-09-12",
+     140.0
+    ],
+    [
+     "2026-09-13",
+     140.0
+    ],
+    [
+     "2026-09-14",
+     140.0
+    ],
+    [
+     "2026-09-15",
+     140.0
+    ],
+    [
+     "2026-09-18",
+     107.1
+    ],
+    [
+     "2026-09-19",
+     107.1
+    ],
+    [
+     "2026-09-20",
+     107.1
+    ],
+    [
+     "2026-09-21",
+     107.1
+    ],
+    [
+     "2026-09-22",
+     107.1
+    ],
+    [
+     "2026-09-23",
+     107.1
+    ],
+    [
+     "2026-09-24",
+     107.1
+    ],
+    [
+     "2026-09-25",
+     107.1
+    ],
+    [
+     "2026-09-27",
+     107.1
+    ],
+    [
+     "2026-09-28",
+     107.1
+    ],
+    [
+     "2026-09-29",
+     140.0
+    ],
+    [
+     "2026-09-30",
+     140.0
+    ],
+    [
+     "2026-10-01",
+     140.0
+    ],
+    [
+     "2026-10-02",
+     140.0
+    ],
+    [
+     "2026-10-03",
+     140.0
+    ],
+    [
+     "2026-10-05",
+     140.0
+    ],
+    [
+     "2026-10-06",
+     140.0
+    ],
+    [
+     "2026-10-07",
+     140.0
+    ],
+    [
+     "2026-10-08",
+     140.0
+    ],
+    [
+     "2026-10-09",
+     140.0
+    ],
+    [
+     "2026-10-10",
+     140.0
+    ],
+    [
+     "2026-10-11",
+     140.0
+    ],
+    [
+     "2026-10-13",
+     140.0
+    ],
+    [
+     "2026-10-14",
+     140.0
+    ],
+    [
+     "2026-10-16",
+     105.0
+    ],
+    [
+     "2026-10-18",
+     105.0
+    ],
+    [
+     "2026-10-19",
+     105.0
+    ],
+    [
+     "2026-10-20",
+     105.0
+    ],
+    [
+     "2026-10-23",
+     105.0
+    ],
+    [
+     "2026-10-24",
+     105.0
+    ],
+    [
+     "2026-10-26",
+     98.0
+    ],
+    [
+     "2026-10-27",
+     98.0
+    ],
+    [
+     "2026-11-04",
+     98.0
+    ],
+    [
+     "2026-11-05",
+     140.0
+    ],
+    [
+     "2026-11-06",
+     140.0
+    ],
+    [
+     "2026-11-07",
+     140.0
+    ],
+    [
+     "2026-11-10",
+     140.0
+    ],
+    [
+     "2026-11-13",
+     140.0
+    ],
+    [
+     "2026-11-14",
+     98.0
+    ],
+    [
+     "2026-11-16",
+     98.0
+    ],
+    [
+     "2026-11-17",
+     140.0
+    ],
+    [
+     "2026-11-20",
+     89.41
+    ],
+    [
+     "2026-11-21",
+     84.0
+    ],
+    [
+     "2026-11-22",
+     98.0
+    ],
+    [
+     "2026-11-24",
+     98.0
+    ],
+    [
+     "2026-11-25",
+     98.0
+    ],
+    [
+     "2026-11-26",
+     86.91
+    ],
+    [
+     "2026-11-27",
+     86.91
+    ],
+    [
+     "2026-11-28",
+     84.44
+    ],
+    [
+     "2026-11-29",
+     84.44
+    ],
+    [
+     "2026-12-05",
+     98.0
+    ],
+    [
+     "2026-12-06",
+     98.0
     ]
    ]
   },
@@ -7854,11 +6624,11 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/713WN7mSObL._AC_SX320_.jpg",
    "variant": "Silver/Blue",
-   "price": 250.75,
-   "prev_price": 253.76,
+   "price": 246.94,
+   "prev_price": 250.75,
    "target_price": 120.0,
-   "min_7d": 250.75,
-   "min_7d_date": "2026-12-05",
+   "min_7d": 246.94,
+   "min_7d_date": "2026-12-06",
    "min_30d": 221.25,
    "min_30d_date": "2026-11-21",
    "min_all": 221.25,
@@ -7867,23 +6637,19 @@ window.RADAR_DATA = {
    "median_all": 295.0,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": -1.1861601513240823,
-   "pct_vs_min_all": 13.333333333333334,
-   "discount_vs_typical": 15.0,
-   "weekly_change": -1.1744768060536752,
-   "volatility_pct": 9.895219748802253,
-   "trend": "bajando (-9.2%/sem)",
+   "pct_vs_prev": -1.5194416749750757,
+   "pct_vs_min_all": 11.611299435028249,
+   "discount_vs_typical": 16.291525423728814,
+   "weekly_change": -2.6875788146279924,
+   "volatility_pct": 9.903157770810624,
+   "trend": "bajando (-8.5%/sem)",
    "best_weekday": "Miercoles",
-   "history_days": 98,
+   "history_days": 99,
    "at_all_time_low": false,
    "triggered": [],
    "score": 8,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-04",
-     295.0
-    ],
     [
      "2026-08-06",
      295.0
@@ -8239,6 +7005,883 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      250.75
+    ],
+    [
+     "2026-12-06",
+     246.94
+    ]
+   ]
+  },
+  {
+   "asin": "B0DT8K8J2Z",
+   "name": "Fossil Men's Watch, Townsman Automatic Stainless Steel Watch for Men",
+   "url": "https://www.amazon.com/dp/B0DT8K8J2Z",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/81PBPWhLyBL._AC_SX320_.jpg",
+   "variant": "Brown Leather/Silver/Blue / 44MM",
+   "price": 232.1,
+   "prev_price": 232.3,
+   "target_price": 120.0,
+   "min_7d": 232.1,
+   "min_7d_date": "2026-12-06",
+   "min_30d": 154.35,
+   "min_30d_date": "2026-11-10",
+   "min_all": 154.35,
+   "min_all_date": "2026-08-01",
+   "max_all": 280.0,
+   "median_all": 271.97,
+   "list_price": 280.0,
+   "amazon_discount": 17.0,
+   "pct_vs_prev": -0.08609556607835431,
+   "pct_vs_min_all": 50.3725299643667,
+   "discount_vs_typical": 14.659705114534702,
+   "weekly_change": -6.535658196754326,
+   "volatility_pct": 11.58619666908942,
+   "trend": "subiendo (+13.4%/sem)",
+   "best_weekday": "Sabado",
+   "history_days": 97,
+   "at_all_time_low": false,
+   "triggered": [],
+   "score": 8,
+   "recommendation": "ESPERAR",
+   "history": [
+    [
+     "2026-08-02",
+     271.97
+    ],
+    [
+     "2026-08-04",
+     271.97
+    ],
+    [
+     "2026-08-06",
+     274.98
+    ],
+    [
+     "2026-08-07",
+     274.98
+    ],
+    [
+     "2026-08-08",
+     274.98
+    ],
+    [
+     "2026-08-09",
+     271.97
+    ],
+    [
+     "2026-08-10",
+     271.97
+    ],
+    [
+     "2026-08-11",
+     271.97
+    ],
+    [
+     "2026-08-12",
+     271.97
+    ],
+    [
+     "2026-08-13",
+     271.97
+    ],
+    [
+     "2026-08-14",
+     271.97
+    ],
+    [
+     "2026-08-17",
+     271.97
+    ],
+    [
+     "2026-08-18",
+     271.97
+    ],
+    [
+     "2026-08-19",
+     271.97
+    ],
+    [
+     "2026-08-20",
+     271.97
+    ],
+    [
+     "2026-08-21",
+     271.97
+    ],
+    [
+     "2026-08-22",
+     280.0
+    ],
+    [
+     "2026-08-23",
+     280.0
+    ],
+    [
+     "2026-08-24",
+     280.0
+    ],
+    [
+     "2026-08-25",
+     280.0
+    ],
+    [
+     "2026-08-26",
+     280.0
+    ],
+    [
+     "2026-08-27",
+     280.0
+    ],
+    [
+     "2026-08-28",
+     280.0
+    ],
+    [
+     "2026-08-29",
+     280.0
+    ],
+    [
+     "2026-08-30",
+     280.0
+    ],
+    [
+     "2026-08-31",
+     280.0
+    ],
+    [
+     "2026-09-01",
+     280.0
+    ],
+    [
+     "2026-09-02",
+     280.0
+    ],
+    [
+     "2026-09-06",
+     274.98
+    ],
+    [
+     "2026-09-08",
+     280.0
+    ],
+    [
+     "2026-09-09",
+     280.0
+    ],
+    [
+     "2026-09-10",
+     280.0
+    ],
+    [
+     "2026-09-11",
+     280.0
+    ],
+    [
+     "2026-09-12",
+     280.0
+    ],
+    [
+     "2026-09-13",
+     275.25
+    ],
+    [
+     "2026-09-14",
+     280.0
+    ],
+    [
+     "2026-09-15",
+     280.0
+    ],
+    [
+     "2026-09-16",
+     280.0
+    ],
+    [
+     "2026-09-18",
+     154.35
+    ],
+    [
+     "2026-09-19",
+     269.96
+    ],
+    [
+     "2026-09-20",
+     269.96
+    ],
+    [
+     "2026-09-21",
+     266.94
+    ],
+    [
+     "2026-09-22",
+     264.98
+    ],
+    [
+     "2026-09-23",
+     264.66
+    ],
+    [
+     "2026-09-24",
+     263.48
+    ],
+    [
+     "2026-09-25",
+     262.1
+    ],
+    [
+     "2026-09-27",
+     264.98
+    ],
+    [
+     "2026-09-28",
+     264.98
+    ],
+    [
+     "2026-09-29",
+     264.98
+    ],
+    [
+     "2026-09-30",
+     273.63
+    ],
+    [
+     "2026-10-01",
+     273.63
+    ],
+    [
+     "2026-10-02",
+     273.63
+    ],
+    [
+     "2026-10-03",
+     273.63
+    ],
+    [
+     "2026-10-05",
+     270.22
+    ],
+    [
+     "2026-10-06",
+     270.22
+    ],
+    [
+     "2026-10-07",
+     270.22
+    ],
+    [
+     "2026-10-08",
+     270.22
+    ],
+    [
+     "2026-10-09",
+     270.22
+    ],
+    [
+     "2026-10-10",
+     270.22
+    ],
+    [
+     "2026-10-11",
+     270.22
+    ],
+    [
+     "2026-10-13",
+     277.04
+    ],
+    [
+     "2026-10-14",
+     277.04
+    ],
+    [
+     "2026-10-16",
+     268.63
+    ],
+    [
+     "2026-10-18",
+     268.63
+    ],
+    [
+     "2026-10-19",
+     268.63
+    ],
+    [
+     "2026-10-20",
+     262.71
+    ],
+    [
+     "2026-10-23",
+     274.01
+    ],
+    [
+     "2026-10-24",
+     277.99
+    ],
+    [
+     "2026-10-26",
+     275.73
+    ],
+    [
+     "2026-10-27",
+     275.73
+    ],
+    [
+     "2026-11-04",
+     250.0
+    ],
+    [
+     "2026-11-05",
+     250.0
+    ],
+    [
+     "2026-11-06",
+     250.0
+    ],
+    [
+     "2026-11-07",
+     250.0
+    ],
+    [
+     "2026-11-10",
+     154.35
+    ],
+    [
+     "2026-11-13",
+     154.35
+    ],
+    [
+     "2026-11-14",
+     154.35
+    ],
+    [
+     "2026-11-16",
+     154.35
+    ],
+    [
+     "2026-11-17",
+     250.0
+    ],
+    [
+     "2026-11-20",
+     236.66
+    ],
+    [
+     "2026-11-21",
+     236.66
+    ],
+    [
+     "2026-11-22",
+     236.66
+    ],
+    [
+     "2026-11-24",
+     234.66
+    ],
+    [
+     "2026-11-25",
+     234.66
+    ],
+    [
+     "2026-11-26",
+     243.45
+    ],
+    [
+     "2026-11-27",
+     240.04
+    ],
+    [
+     "2026-11-28",
+     240.04
+    ],
+    [
+     "2026-11-29",
+     248.33
+    ],
+    [
+     "2026-12-05",
+     232.3
+    ],
+    [
+     "2026-12-06",
+     232.1
+    ]
+   ]
+  },
+  {
+   "asin": "B00LO7WHM2",
+   "name": "Armani Exchange A|X Chronograph Men's Watch, Stainless Steel Analog Watch for Men",
+   "url": "https://www.amazon.com/dp/B00LO7WHM2",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/71OU1BoiSFL._AC_SX320_.jpg",
+   "variant": "Black/Gold Rivet",
+   "price": 229.5,
+   "prev_price": 229.5,
+   "target_price": 120.0,
+   "min_7d": 229.5,
+   "min_7d_date": "2026-12-05",
+   "min_30d": 135.0,
+   "min_30d_date": "2026-11-20",
+   "min_all": 135.0,
+   "min_all_date": "2026-11-20",
+   "max_all": 300.0,
+   "median_all": 264.265,
+   "list_price": 300.0,
+   "amazon_discount": 24.0,
+   "pct_vs_prev": 0.0,
+   "pct_vs_min_all": 70.0,
+   "discount_vs_typical": 13.15535541974911,
+   "weekly_change": 70.0,
+   "volatility_pct": 21.740798795041602,
+   "trend": "bajando (-28.6%/sem)",
+   "best_weekday": "Domingo",
+   "history_days": 96,
+   "at_all_time_low": false,
+   "triggered": [],
+   "score": 8,
+   "recommendation": "ESPERAR",
+   "history": [
+    [
+     "2026-08-06",
+     292.41
+    ],
+    [
+     "2026-08-07",
+     292.41
+    ],
+    [
+     "2026-08-08",
+     297.87
+    ],
+    [
+     "2026-08-09",
+     297.87
+    ],
+    [
+     "2026-08-10",
+     297.87
+    ],
+    [
+     "2026-08-11",
+     297.87
+    ],
+    [
+     "2026-08-12",
+     297.87
+    ],
+    [
+     "2026-08-13",
+     297.87
+    ],
+    [
+     "2026-08-14",
+     240.0
+    ],
+    [
+     "2026-08-17",
+     240.0
+    ],
+    [
+     "2026-08-18",
+     240.0
+    ],
+    [
+     "2026-08-19",
+     240.0
+    ],
+    [
+     "2026-08-20",
+     240.0
+    ],
+    [
+     "2026-08-21",
+     240.0
+    ],
+    [
+     "2026-08-22",
+     240.0
+    ],
+    [
+     "2026-08-23",
+     240.0
+    ],
+    [
+     "2026-08-24",
+     240.0
+    ],
+    [
+     "2026-08-25",
+     237.31
+    ],
+    [
+     "2026-08-26",
+     298.21
+    ],
+    [
+     "2026-08-27",
+     298.21
+    ],
+    [
+     "2026-08-28",
+     297.97
+    ],
+    [
+     "2026-08-29",
+     299.05
+    ],
+    [
+     "2026-08-30",
+     299.05
+    ],
+    [
+     "2026-08-31",
+     299.05
+    ],
+    [
+     "2026-09-01",
+     299.05
+    ],
+    [
+     "2026-09-02",
+     300.0
+    ],
+    [
+     "2026-09-03",
+     300.0
+    ],
+    [
+     "2026-09-04",
+     300.0
+    ],
+    [
+     "2026-09-05",
+     300.0
+    ],
+    [
+     "2026-09-06",
+     300.0
+    ],
+    [
+     "2026-09-07",
+     300.0
+    ],
+    [
+     "2026-09-08",
+     300.0
+    ],
+    [
+     "2026-09-09",
+     300.0
+    ],
+    [
+     "2026-09-10",
+     300.0
+    ],
+    [
+     "2026-09-11",
+     300.0
+    ],
+    [
+     "2026-09-12",
+     300.0
+    ],
+    [
+     "2026-09-13",
+     300.0
+    ],
+    [
+     "2026-09-14",
+     300.0
+    ],
+    [
+     "2026-09-15",
+     300.0
+    ],
+    [
+     "2026-09-16",
+     300.0
+    ],
+    [
+     "2026-09-17",
+     298.42
+    ],
+    [
+     "2026-09-18",
+     298.42
+    ],
+    [
+     "2026-09-19",
+     298.42
+    ],
+    [
+     "2026-09-20",
+     298.42
+    ],
+    [
+     "2026-09-21",
+     298.42
+    ],
+    [
+     "2026-09-22",
+     298.42
+    ],
+    [
+     "2026-09-23",
+     298.33
+    ],
+    [
+     "2026-09-24",
+     298.33
+    ],
+    [
+     "2026-09-27",
+     229.5
+    ],
+    [
+     "2026-09-28",
+     229.5
+    ],
+    [
+     "2026-09-29",
+     229.5
+    ],
+    [
+     "2026-09-30",
+     229.5
+    ],
+    [
+     "2026-10-01",
+     229.5
+    ],
+    [
+     "2026-10-02",
+     229.5
+    ],
+    [
+     "2026-10-03",
+     229.5
+    ],
+    [
+     "2026-10-05",
+     229.5
+    ],
+    [
+     "2026-10-06",
+     229.5
+    ],
+    [
+     "2026-10-07",
+     229.5
+    ],
+    [
+     "2026-10-08",
+     229.5
+    ],
+    [
+     "2026-10-09",
+     229.5
+    ],
+    [
+     "2026-10-10",
+     229.5
+    ],
+    [
+     "2026-10-11",
+     229.5
+    ],
+    [
+     "2026-10-13",
+     229.5
+    ],
+    [
+     "2026-10-14",
+     229.5
+    ],
+    [
+     "2026-10-16",
+     229.5
+    ],
+    [
+     "2026-10-18",
+     229.5
+    ],
+    [
+     "2026-10-19",
+     229.5
+    ],
+    [
+     "2026-10-20",
+     229.5
+    ],
+    [
+     "2026-10-23",
+     229.5
+    ],
+    [
+     "2026-10-24",
+     229.5
+    ],
+    [
+     "2026-10-26",
+     293.65
+    ],
+    [
+     "2026-10-27",
+     293.85
+    ],
+    [
+     "2026-11-04",
+     289.54
+    ],
+    [
+     "2026-11-05",
+     289.54
+    ],
+    [
+     "2026-11-06",
+     289.59
+    ],
+    [
+     "2026-11-07",
+     289.47
+    ],
+    [
+     "2026-11-13",
+     288.53
+    ],
+    [
+     "2026-11-14",
+     288.53
+    ],
+    [
+     "2026-11-16",
+     289.05
+    ],
+    [
+     "2026-11-20",
+     135.0
+    ],
+    [
+     "2026-11-21",
+     135.0
+    ],
+    [
+     "2026-11-22",
+     135.0
+    ],
+    [
+     "2026-11-24",
+     135.0
+    ],
+    [
+     "2026-11-25",
+     135.0
+    ],
+    [
+     "2026-11-26",
+     135.0
+    ],
+    [
+     "2026-11-27",
+     135.0
+    ],
+    [
+     "2026-11-28",
+     135.0
+    ],
+    [
+     "2026-11-29",
+     135.0
+    ],
+    [
+     "2026-12-05",
+     229.5
+    ],
+    [
+     "2026-12-06",
+     229.5
+    ]
+   ]
+  },
+  {
+   "asin": "B093THFRXG",
+   "name": "G-Shock Men's GBD200 Square Case Watch Black",
+   "url": "https://www.amazon.com/dp/B093THFRXG",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/61cn-miWbKL._AC_SX320_.jpg",
+   "variant": "",
+   "price": 130.0,
+   "prev_price": 132.28,
+   "target_price": 90.0,
+   "min_7d": 130.0,
+   "min_7d_date": "2026-12-06",
+   "min_30d": 123.49,
+   "min_30d_date": "2026-11-14",
+   "min_all": 123.49,
+   "min_all_date": "2026-11-14",
+   "max_all": 149.0,
+   "median_all": 139.495,
+   "list_price": null,
+   "amazon_discount": null,
+   "pct_vs_prev": -1.7236165709101914,
+   "pct_vs_min_all": 5.271681917564179,
+   "discount_vs_typical": 6.806695580486759,
+   "weekly_change": -12.751677852348994,
+   "volatility_pct": 5.202217462386424,
+   "trend": "estable",
+   "best_weekday": "-",
+   "history_days": 12,
+   "at_all_time_low": false,
+   "triggered": [],
+   "score": 8,
+   "recommendation": "ESPERAR",
+   "history": [
+    [
+     "2026-11-13",
+     139.99
+    ],
+    [
+     "2026-11-14",
+     123.49
+    ],
+    [
+     "2026-11-16",
+     139.99
+    ],
+    [
+     "2026-11-22",
+     139.0
+    ],
+    [
+     "2026-11-24",
+     139.0
+    ],
+    [
+     "2026-11-25",
+     139.0
+    ],
+    [
+     "2026-11-26",
+     149.0
+    ],
+    [
+     "2026-11-27",
+     144.99
+    ],
+    [
+     "2026-11-28",
+     143.94
+    ],
+    [
+     "2026-11-29",
+     149.0
+    ],
+    [
+     "2026-12-05",
+     132.28
+    ],
+    [
+     "2026-12-06",
+     130.0
     ]
    ]
   },
@@ -8250,10 +7893,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/818lBoWqXtL._AC_SX320_.jpg",
    "variant": "Silver/Blue",
    "price": 101.45,
-   "prev_price": 80.3,
+   "prev_price": 101.45,
    "target_price": 80.0,
-   "min_7d": 80.3,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 101.45,
+   "min_7d_date": "2026-12-05",
    "min_30d": 80.3,
    "min_30d_date": "2026-11-20",
    "min_all": 80.3,
@@ -8262,23 +7905,19 @@ window.RADAR_DATA = {
    "median_all": 99.45,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 26.338729763387303,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 26.338729763387303,
    "discount_vs_typical": -2.0110608345902463,
    "weekly_change": 26.338729763387303,
-   "volatility_pct": 16.819675266447813,
-   "trend": "bajando (-19.8%/sem)",
+   "volatility_pct": 16.750246506763293,
+   "trend": "bajando (-15.0%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 99,
+   "history_days": 100,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-31",
-     108.0
-    ],
     [
      "2026-08-01",
      108.0
@@ -8634,6 +8273,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      101.45
+    ],
+    [
+     "2026-12-06",
+     101.45
     ]
    ]
   },
@@ -8788,10 +8431,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71UIocsjBUL._AC_SX320_.jpg",
    "variant": "Black/Silver",
    "price": 107.1,
-   "prev_price": 85.0,
+   "prev_price": 107.1,
    "target_price": 80.0,
-   "min_7d": 85.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 107.1,
+   "min_7d_date": "2026-12-05",
    "min_30d": 85.0,
    "min_30d_date": "2026-11-20",
    "min_all": 85.0,
@@ -8800,23 +8443,19 @@ window.RADAR_DATA = {
    "median_all": 99.45,
    "list_price": 180.0,
    "amazon_discount": 41.0,
-   "pct_vs_prev": 25.999999999999996,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 25.999999999999996,
    "discount_vs_typical": -7.692307692307683,
    "weekly_change": 25.999999999999996,
-   "volatility_pct": 20.346895637099774,
-   "trend": "bajando (-9.9%/sem)",
+   "volatility_pct": 20.255720971291566,
+   "trend": "bajando (-5.4%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 98,
+   "history_days": 99,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-30",
-     108.0
-    ],
     [
      "2026-07-31",
      108.0
@@ -9172,6 +8811,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      107.1
+    ],
+    [
+     "2026-12-06",
+     107.1
     ]
    ]
   },
@@ -9183,10 +8826,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71kQQ7nuQhL._AC_SX320_.jpg",
    "variant": "Black/Black",
    "price": 128.95,
-   "prev_price": 108.96,
+   "prev_price": 128.95,
    "target_price": 80.0,
-   "min_7d": 108.96,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 128.95,
+   "min_7d_date": "2026-12-05",
    "min_30d": 108.96,
    "min_30d_date": "2026-11-24",
    "min_all": 107.5,
@@ -9195,23 +8838,19 @@ window.RADAR_DATA = {
    "median_all": 128.95,
    "list_price": 215.0,
    "amazon_discount": 40.0,
-   "pct_vs_prev": 18.346182085168866,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 19.953488372093013,
    "discount_vs_typical": 0.0,
    "weekly_change": 18.346182085168866,
-   "volatility_pct": 4.388689425494287,
-   "trend": "bajando (-7.6%/sem)",
+   "volatility_pct": 4.367654925205754,
+   "trend": "bajando (-5.9%/sem)",
    "best_weekday": "Miercoles",
-   "history_days": 97,
+   "history_days": 98,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-29",
-     128.95
-    ],
     [
      "2026-07-30",
      128.95
@@ -9567,6 +9206,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      128.95
+    ],
+    [
+     "2026-12-06",
+     128.95
     ]
    ]
   },
@@ -9577,11 +9220,11 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/71Qck57ImqL._AC_SX320_.jpg",
    "variant": "Silver/Black / 44MM",
-   "price": 116.19,
-   "prev_price": 98.75,
+   "price": 123.95,
+   "prev_price": 116.19,
    "target_price": 60.0,
-   "min_7d": 98.75,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 116.19,
+   "min_7d_date": "2026-12-05",
    "min_30d": 98.75,
    "min_30d_date": "2026-11-21",
    "min_all": 98.75,
@@ -9590,23 +9233,19 @@ window.RADAR_DATA = {
    "median_all": 103.95,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 17.660759493670884,
-   "pct_vs_min_all": 17.660759493670884,
-   "discount_vs_typical": -11.77489177489177,
-   "weekly_change": 17.660759493670884,
-   "volatility_pct": 7.452674144125146,
-   "trend": "bajando (-10.6%/sem)",
+   "pct_vs_prev": 6.678715896376628,
+   "pct_vs_min_all": 25.518987341772153,
+   "discount_vs_typical": -19.24001924001924,
+   "weekly_change": 25.518987341772153,
+   "volatility_pct": 7.5674903304372485,
+   "trend": "bajando (-6.3%/sem)",
    "best_weekday": "Martes",
-   "history_days": 96,
+   "history_days": 97,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-31",
-     103.95
-    ],
     [
      "2026-08-01",
      103.95
@@ -9962,6 +9601,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      116.19
+    ],
+    [
+     "2026-12-06",
+     123.95
     ]
    ]
   },
@@ -9976,32 +9619,28 @@ window.RADAR_DATA = {
    "prev_price": 180.8,
    "target_price": 100.0,
    "min_7d": 180.8,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 161.06,
    "min_30d_date": "2026-11-20",
    "min_all": 135.8,
    "min_all_date": "2026-10-07",
    "max_all": 180.8,
-   "median_all": 160.05,
+   "median_all": 160.33,
    "list_price": null,
    "amazon_discount": null,
    "pct_vs_prev": 0.0,
    "pct_vs_min_all": 33.136966126656844,
-   "discount_vs_typical": -12.96469853170884,
+   "discount_vs_typical": -12.76741720202083,
    "weekly_change": 0.0,
-   "volatility_pct": 5.929705088123663,
-   "trend": "subiendo (+5.1%/sem)",
+   "volatility_pct": 6.049336246930997,
+   "trend": "subiendo (+5.4%/sem)",
    "best_weekday": "Jueves",
-   "history_days": 98,
+   "history_days": 99,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-04",
-     145.38
-    ],
     [
      "2026-08-06",
      145.38
@@ -10357,6 +9996,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      180.8
+    ],
+    [
+     "2026-12-06",
+     180.8
     ]
    ]
   },
@@ -10368,35 +10011,31 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/7124nnz7GXL._AC_SX320_.jpg",
    "variant": "Blue/Silver Tone/Blue",
    "price": 136.8,
-   "prev_price": 68.42,
+   "prev_price": 136.8,
    "target_price": 90.0,
-   "min_7d": 68.42,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 136.8,
+   "min_7d_date": "2026-12-05",
    "min_30d": 68.42,
    "min_30d_date": "2026-11-20",
    "min_all": 68.42,
    "min_all_date": "2026-11-20",
    "max_all": 136.8,
-   "median_all": 99.63,
+   "median_all": 99.715,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 99.94153756211635,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 99.94153756211635,
-   "discount_vs_typical": -37.30803974706415,
+   "discount_vs_typical": -37.190994333851485,
    "weekly_change": 99.94153756211635,
-   "volatility_pct": 22.84050483930594,
-   "trend": "bajando (-31.5%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 99,
+   "volatility_pct": 22.89549957417799,
+   "trend": "bajando (-21.0%/sem)",
+   "best_weekday": "Jueves",
+   "history_days": 100,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-06",
-     99.1
-    ],
     [
      "2026-08-07",
      99.28
@@ -10752,6 +10391,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      136.8
+    ],
+    [
+     "2026-12-06",
+     136.8
     ]
    ]
   },
@@ -10766,7 +10409,7 @@ window.RADAR_DATA = {
    "prev_price": 165.0,
    "target_price": 100.0,
    "min_7d": 165.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 99.5,
    "min_30d_date": "2026-11-26",
    "min_all": 99.5,
@@ -10778,20 +10421,16 @@ window.RADAR_DATA = {
    "pct_vs_prev": 0.0,
    "pct_vs_min_all": 65.82914572864321,
    "discount_vs_typical": 0.0,
-   "weekly_change": 65.82914572864321,
-   "volatility_pct": 13.065065018447411,
-   "trend": "bajando (-11.6%/sem)",
+   "weekly_change": 0.0,
+   "volatility_pct": 13.011253303562581,
+   "trend": "bajando (-4.8%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 100,
+   "history_days": 101,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-07",
-     165.0
-    ],
     [
      "2026-08-08",
      165.0
@@ -11147,6 +10786,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      165.0
+    ],
+    [
+     "2026-12-06",
+     165.0
     ]
    ]
   },
@@ -11158,10 +10801,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71XEKJM4S-L._AC_SX320_.jpg",
    "variant": "Red/Black/Black",
    "price": 124.8,
-   "prev_price": 80.89,
+   "prev_price": 124.8,
    "target_price": 90.0,
-   "min_7d": 80.89,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 124.8,
+   "min_7d_date": "2026-12-05",
    "min_30d": 80.89,
    "min_30d_date": "2026-11-20",
    "min_all": 80.89,
@@ -11170,23 +10813,19 @@ window.RADAR_DATA = {
    "median_all": 115.5,
    "list_price": 156.0,
    "amazon_discount": 20.0,
-   "pct_vs_prev": 54.2835950055631,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 54.2835950055631,
    "discount_vs_typical": -8.051948051948049,
    "weekly_change": 54.2835950055631,
-   "volatility_pct": 15.446637686955386,
-   "trend": "bajando (-20.0%/sem)",
+   "volatility_pct": 15.394318780166033,
+   "trend": "bajando (-13.4%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 98,
+   "history_days": 99,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-04",
-     105.26
-    ],
     [
      "2026-08-06",
      115.5
@@ -11542,6 +11181,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      124.8
+    ],
+    [
+     "2026-12-06",
+     124.8
     ]
    ]
   },
@@ -11648,35 +11291,31 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71-tw6TndQL._AC_SX320_.jpg",
    "variant": "Silver/Green",
    "price": 136.0,
-   "prev_price": 120.0,
+   "prev_price": 136.0,
    "target_price": 100.0,
-   "min_7d": 120.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 136.0,
+   "min_7d_date": "2026-12-05",
    "min_30d": 120.0,
    "min_30d_date": "2026-11-21",
    "min_all": 112.0,
    "min_all_date": "2026-09-09",
    "max_all": 160.0,
-   "median_all": 129.82,
+   "median_all": 132.91,
    "list_price": 160.0,
    "amazon_discount": 15.0,
-   "pct_vs_prev": 13.333333333333334,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 21.428571428571427,
-   "discount_vs_typical": -4.760437528886156,
+   "discount_vs_typical": -2.324881498758561,
    "weekly_change": 13.333333333333334,
-   "volatility_pct": 15.133793679943539,
-   "trend": "bajando (-16.1%/sem)",
+   "volatility_pct": 15.056003619130765,
+   "trend": "bajando (-14.4%/sem)",
    "best_weekday": "Lunes",
-   "history_days": 97,
+   "history_days": 98,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-02",
-     160.0
-    ],
     [
      "2026-08-04",
      160.0
@@ -12032,6 +11671,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      136.0
+    ],
+    [
+     "2026-12-06",
+     136.0
     ]
    ]
   },
@@ -12046,7 +11689,7 @@ window.RADAR_DATA = {
    "prev_price": 280.0,
    "target_price": 110.0,
    "min_7d": 280.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d_date": "2026-12-05",
    "min_30d": 145.95,
    "min_30d_date": "2026-11-10",
    "min_all": 134.62,
@@ -12058,20 +11701,16 @@ window.RADAR_DATA = {
    "pct_vs_prev": 0.0,
    "pct_vs_min_all": 107.99286881592631,
    "discount_vs_typical": -91.8465227817746,
-   "weekly_change": 91.83337900794737,
-   "volatility_pct": 24.334968042565524,
-   "trend": "estable",
+   "weekly_change": 0.0,
+   "volatility_pct": 24.91822429798827,
+   "trend": "subiendo (+14.1%/sem)",
    "best_weekday": "Jueves",
-   "history_days": 99,
+   "history_days": 100,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-06",
-     145.95
-    ],
     [
      "2026-08-07",
      145.95
@@ -12427,6 +12066,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      280.0
+    ],
+    [
+     "2026-12-06",
+     280.0
     ]
    ]
   },
@@ -12437,36 +12080,32 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/71uk8pSZRoL._AC_SX320_.jpg",
    "variant": "Brown Leather/Black",
-   "price": 200.47,
-   "prev_price": 139.43,
+   "price": 230.11,
+   "prev_price": 200.47,
    "target_price": 100.0,
-   "min_7d": 139.43,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 200.47,
+   "min_7d_date": "2026-12-05",
    "min_30d": 138.6,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 138.6,
    "min_all_date": "2026-07-25",
-   "max_all": 200.47,
+   "max_all": 230.11,
    "median_all": 138.6,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 43.77823997704941,
-   "pct_vs_min_all": 44.63924963924965,
-   "discount_vs_typical": -44.63924963924965,
-   "weekly_change": 43.77823997704941,
-   "volatility_pct": 4.618983025847112,
-   "trend": "subiendo (+7.6%/sem)",
+   "pct_vs_prev": 14.785254651568822,
+   "pct_vs_min_all": 66.02453102453104,
+   "discount_vs_typical": -66.02453102453104,
+   "weekly_change": 65.03621889119988,
+   "volatility_pct": 7.865506648903555,
+   "trend": "subiendo (+14.6%/sem)",
    "best_weekday": "Lunes",
-   "history_days": 99,
+   "history_days": 100,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-06",
-     138.6
-    ],
     [
      "2026-08-07",
      138.6
@@ -12822,6 +12461,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      200.47
+    ],
+    [
+     "2026-12-06",
+     230.11
     ]
    ]
   },
@@ -12832,11 +12475,11 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/71tR5ck6gbL._AC_SX320_.jpg",
    "variant": "Brown Leather/Silver/Blue Dial / 44MM",
-   "price": 152.93,
-   "prev_price": 136.29,
+   "price": 149.52,
+   "prev_price": 152.93,
    "target_price": 100.0,
-   "min_7d": 136.29,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 149.52,
+   "min_7d_date": "2026-12-06",
    "min_30d": 131.95,
    "min_30d_date": "2026-11-24",
    "min_all": 129.13,
@@ -12845,23 +12488,19 @@ window.RADAR_DATA = {
    "median_all": 138.6,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 12.209259666886798,
-   "pct_vs_min_all": 18.431038488345088,
-   "discount_vs_typical": -10.33910533910535,
-   "weekly_change": 15.882397514586655,
-   "volatility_pct": 8.841710324476923,
-   "trend": "bajando (-5.9%/sem)",
+   "pct_vs_prev": -2.229778329954879,
+   "pct_vs_min_all": 15.790288856191449,
+   "discount_vs_typical": -7.87878787878789,
+   "weekly_change": 9.707241910631755,
+   "volatility_pct": 8.796234140191642,
+   "trend": "bajando (-4.4%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 97,
+   "history_days": 98,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-02",
-     138.6
-    ],
     [
      "2026-08-04",
      138.6
@@ -13217,6 +12856,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      152.93
+    ],
+    [
+     "2026-12-06",
+     149.52
     ]
    ]
   },
@@ -13233,7 +12876,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 223.95,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 147.3,
    "min_all_date": "2026-07-28",
    "max_all": 223.95,
@@ -13735,7 +13378,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 257.5,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 257.5,
    "min_all_date": "2026-10-14",
    "max_all": 405.0,
@@ -14109,10 +13752,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/81V4LJX6Z8L._AC_SX320_.jpg",
    "variant": "",
    "price": 318.95,
-   "prev_price": 294.99,
+   "prev_price": 318.95,
    "target_price": 150.0,
-   "min_7d": 294.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 318.95,
+   "min_7d_date": "2026-12-05",
    "min_30d": 278.95,
    "min_30d_date": "2026-11-13",
    "min_all": 278.95,
@@ -14121,23 +13764,19 @@ window.RADAR_DATA = {
    "median_all": 318.95,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 8.122309230821378,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 14.33948736332676,
    "discount_vs_typical": 0.0,
-   "weekly_change": 13.93105911769959,
-   "volatility_pct": 5.5049541906808654,
-   "trend": "estable",
+   "weekly_change": 8.122309230821378,
+   "volatility_pct": 5.481758514330562,
+   "trend": "subiendo (+3.4%/sem)",
    "best_weekday": "Sabado",
-   "history_days": 97,
+   "history_days": 98,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-02",
-     285.84
-    ],
     [
      "2026-08-04",
      285.94
@@ -14493,6 +14132,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      318.95
+    ],
+    [
+     "2026-12-06",
+     318.95
     ]
    ]
   },
@@ -14504,26 +14147,26 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71YY+x5o3NL._AC_SX320_.jpg",
    "variant": "Brown/Green",
    "price": 107.1,
-   "prev_price": 90.0,
+   "prev_price": 107.1,
    "target_price": 90.0,
-   "min_7d": 90.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 107.1,
+   "min_7d_date": "2026-12-05",
    "min_30d": 90.0,
    "min_30d_date": "2026-11-20",
    "min_all": 90.0,
    "min_all_date": "2026-11-20",
    "max_all": 154.0,
-   "median_all": 109.0,
+   "median_all": 108.0,
    "list_price": 180.0,
    "amazon_discount": 41.0,
-   "pct_vs_prev": 18.999999999999993,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 18.999999999999993,
-   "discount_vs_typical": 1.7431192660550512,
+   "discount_vs_typical": 0.8333333333333385,
    "weekly_change": 18.999999999999993,
-   "volatility_pct": 14.710582725902668,
-   "trend": "bajando (-15.1%/sem)",
+   "volatility_pct": 14.647573201753152,
+   "trend": "bajando (-4.8%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 86,
+   "history_days": 87,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
@@ -14872,6 +14515,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      107.1
+    ],
+    [
+     "2026-12-06",
+     107.1
     ]
    ]
   },
@@ -14883,35 +14530,31 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/81ZZjhA2VKL._AC_SX320_.jpg",
    "variant": "Black/Brown Leather",
    "price": 116.03,
-   "prev_price": 83.93,
+   "prev_price": 116.03,
    "target_price": 90.0,
-   "min_7d": 83.93,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 116.03,
+   "min_7d_date": "2026-12-05",
    "min_30d": 83.93,
    "min_30d_date": "2026-11-20",
    "min_all": 83.93,
    "min_all_date": "2026-11-20",
    "max_all": 195.0,
-   "median_all": 113.82,
+   "median_all": 114.99,
    "list_price": 195.0,
    "amazon_discount": 40.0,
-   "pct_vs_prev": 38.24615751221255,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 38.24615751221255,
-   "discount_vs_typical": -1.9416622737656017,
+   "discount_vs_typical": -0.9044264718671244,
    "weekly_change": 38.24615751221255,
-   "volatility_pct": 24.128665926567013,
-   "trend": "bajando (-8.4%/sem)",
+   "volatility_pct": 24.01117602517161,
+   "trend": "estable",
    "best_weekday": "Viernes",
-   "history_days": 92,
+   "history_days": 93,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-29",
-     114.99
-    ],
     [
      "2026-07-30",
      195.0
@@ -15267,6 +14910,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      116.03
+    ],
+    [
+     "2026-12-06",
+     116.03
     ]
    ]
   },
@@ -15278,7 +14925,7 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_SX320_.jpg",
    "variant": "Black",
    "price": 130.9,
-   "prev_price": 84.37,
+   "prev_price": 130.9,
    "target_price": 90.0,
    "min_7d": 130.9,
    "min_7d_date": "2026-12-05",
@@ -15290,23 +14937,19 @@ window.RADAR_DATA = {
    "median_all": 121.55,
    "list_price": 180.0,
    "amazon_discount": 27.0,
-   "pct_vs_prev": 55.14993481095176,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 55.14993481095176,
    "discount_vs_typical": -7.6923076923077,
-   "weekly_change": 55.14993481095176,
-   "volatility_pct": 21.548498054656655,
-   "trend": "bajando (-16.6%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 92,
+   "weekly_change": 0.0,
+   "volatility_pct": 21.429738091992878,
+   "trend": "bajando (-3.0%/sem)",
+   "best_weekday": "Viernes",
+   "history_days": 93,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-07-29",
-     132.0
-    ],
     [
      "2026-07-30",
      132.0
@@ -15662,6 +15305,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      130.9
+    ],
+    [
+     "2026-12-06",
+     130.9
     ]
    ]
   },
@@ -15677,8 +15324,8 @@ window.RADAR_DATA = {
    "target_price": 120.0,
    "min_7d": null,
    "min_7d_date": "",
-   "min_30d": 209.0,
-   "min_30d_date": "2026-11-06",
+   "min_30d": 315.0,
+   "min_30d_date": "2026-11-07",
    "min_all": 189.0,
    "min_all_date": "2026-07-26",
    "max_all": 344.25,
@@ -15969,7 +15616,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 209.0,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 205.01,
    "min_all_date": "2026-10-09",
    "max_all": 405.0,
@@ -16332,6 +15979,401 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "asin": "B016Q1BZQO",
+   "name": "Armani Exchange A|X Stainless Steel Chronograph Watch for Men",
+   "url": "https://www.amazon.com/dp/B016Q1BZQO",
+   "category": "",
+   "image": "https://m.media-amazon.com/images/I/71zU+ScoDdL._AC_SX320_.jpg",
+   "variant": "Black/Black Silicone",
+   "price": 114.75,
+   "prev_price": 114.75,
+   "target_price": 90.0,
+   "min_7d": 114.75,
+   "min_7d_date": "2026-12-05",
+   "min_30d": 100.96,
+   "min_30d_date": "2026-11-07",
+   "min_all": 86.78,
+   "min_all_date": "2026-08-27",
+   "max_all": 150.0,
+   "median_all": 88.01,
+   "list_price": 150.0,
+   "amazon_discount": 24.0,
+   "pct_vs_prev": 0.0,
+   "pct_vs_min_all": 32.23092878543443,
+   "discount_vs_typical": -30.382911032837168,
+   "weekly_change": -23.5,
+   "volatility_pct": 18.979527263294898,
+   "trend": "subiendo (+7.1%/sem)",
+   "best_weekday": "Lunes",
+   "history_days": 97,
+   "at_all_time_low": false,
+   "triggered": [],
+   "score": 0,
+   "recommendation": "ESPERAR",
+   "history": [
+    [
+     "2026-08-04",
+     101.95
+    ],
+    [
+     "2026-08-06",
+     101.95
+    ],
+    [
+     "2026-08-07",
+     87.63
+    ],
+    [
+     "2026-08-08",
+     87.55
+    ],
+    [
+     "2026-08-09",
+     87.55
+    ],
+    [
+     "2026-08-10",
+     87.52
+    ],
+    [
+     "2026-08-11",
+     87.48
+    ],
+    [
+     "2026-08-12",
+     87.48
+    ],
+    [
+     "2026-08-13",
+     87.42
+    ],
+    [
+     "2026-08-14",
+     87.38
+    ],
+    [
+     "2026-08-17",
+     87.11
+    ],
+    [
+     "2026-08-18",
+     87.05
+    ],
+    [
+     "2026-08-19",
+     87.05
+    ],
+    [
+     "2026-08-20",
+     86.95
+    ],
+    [
+     "2026-08-21",
+     86.79
+    ],
+    [
+     "2026-08-22",
+     86.79
+    ],
+    [
+     "2026-08-23",
+     86.79
+    ],
+    [
+     "2026-08-24",
+     86.79
+    ],
+    [
+     "2026-08-27",
+     86.78
+    ],
+    [
+     "2026-08-28",
+     86.79
+    ],
+    [
+     "2026-08-29",
+     86.78
+    ],
+    [
+     "2026-08-30",
+     86.78
+    ],
+    [
+     "2026-08-31",
+     86.79
+    ],
+    [
+     "2026-09-01",
+     86.78
+    ],
+    [
+     "2026-09-02",
+     86.79
+    ],
+    [
+     "2026-09-03",
+     86.79
+    ],
+    [
+     "2026-09-04",
+     86.79
+    ],
+    [
+     "2026-09-05",
+     86.79
+    ],
+    [
+     "2026-09-06",
+     86.78
+    ],
+    [
+     "2026-09-07",
+     86.79
+    ],
+    [
+     "2026-09-08",
+     95.05
+    ],
+    [
+     "2026-09-09",
+     87.27
+    ],
+    [
+     "2026-09-10",
+     87.27
+    ],
+    [
+     "2026-09-11",
+     92.4
+    ],
+    [
+     "2026-09-12",
+     92.4
+    ],
+    [
+     "2026-09-13",
+     101.95
+    ],
+    [
+     "2026-09-14",
+     101.95
+    ],
+    [
+     "2026-09-15",
+     101.95
+    ],
+    [
+     "2026-09-16",
+     101.95
+    ],
+    [
+     "2026-09-17",
+     87.7
+    ],
+    [
+     "2026-09-18",
+     101.95
+    ],
+    [
+     "2026-09-19",
+     101.95
+    ],
+    [
+     "2026-09-20",
+     87.7
+    ],
+    [
+     "2026-09-21",
+     87.71
+    ],
+    [
+     "2026-09-22",
+     101.95
+    ],
+    [
+     "2026-09-23",
+     101.95
+    ],
+    [
+     "2026-09-24",
+     87.78
+    ],
+    [
+     "2026-09-25",
+     87.81
+    ],
+    [
+     "2026-09-27",
+     87.85
+    ],
+    [
+     "2026-09-28",
+     87.85
+    ],
+    [
+     "2026-09-29",
+     87.88
+    ],
+    [
+     "2026-09-30",
+     87.86
+    ],
+    [
+     "2026-10-01",
+     87.9
+    ],
+    [
+     "2026-10-02",
+     87.94
+    ],
+    [
+     "2026-10-03",
+     87.96
+    ],
+    [
+     "2026-10-05",
+     87.98
+    ],
+    [
+     "2026-10-06",
+     88.01
+    ],
+    [
+     "2026-10-07",
+     88.01
+    ],
+    [
+     "2026-10-08",
+     88.03
+    ],
+    [
+     "2026-10-09",
+     88.06
+    ],
+    [
+     "2026-10-10",
+     88.07
+    ],
+    [
+     "2026-10-11",
+     88.13
+    ],
+    [
+     "2026-10-13",
+     88.18
+    ],
+    [
+     "2026-10-14",
+     88.29
+    ],
+    [
+     "2026-10-16",
+     88.54
+    ],
+    [
+     "2026-10-18",
+     88.74
+    ],
+    [
+     "2026-10-19",
+     88.74
+    ],
+    [
+     "2026-10-20",
+     88.76
+    ],
+    [
+     "2026-10-23",
+     89.4
+    ],
+    [
+     "2026-10-24",
+     89.5
+    ],
+    [
+     "2026-10-26",
+     101.95
+    ],
+    [
+     "2026-10-27",
+     101.95
+    ],
+    [
+     "2026-11-04",
+     101.95
+    ],
+    [
+     "2026-11-05",
+     90.54
+    ],
+    [
+     "2026-11-06",
+     99.34
+    ],
+    [
+     "2026-11-07",
+     100.96
+    ],
+    [
+     "2026-11-13",
+     121.94
+    ],
+    [
+     "2026-11-14",
+     101.95
+    ],
+    [
+     "2026-11-16",
+     126.63
+    ],
+    [
+     "2026-11-20",
+     150.0
+    ],
+    [
+     "2026-11-21",
+     150.0
+    ],
+    [
+     "2026-11-22",
+     150.0
+    ],
+    [
+     "2026-11-24",
+     150.0
+    ],
+    [
+     "2026-11-25",
+     150.0
+    ],
+    [
+     "2026-11-26",
+     150.0
+    ],
+    [
+     "2026-11-27",
+     150.0
+    ],
+    [
+     "2026-11-28",
+     150.0
+    ],
+    [
+     "2026-11-29",
+     150.0
+    ],
+    [
+     "2026-12-05",
+     114.75
+    ],
+    [
+     "2026-12-06",
+     114.75
+    ]
+   ]
+  },
+  {
    "asin": "B0GC4DWMBD",
    "name": "ROCOSJEWE R0143 Double-Sided Skeleton Automatic Watch for Men, Luxury Self-Winding Mechani",
    "url": "https://www.amazon.com/dp/B0GC4DWMBD",
@@ -16339,10 +16381,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71JUDlutV-L._AC_SX320_.jpg",
    "variant": "Black",
    "price": 189.0,
-   "prev_price": 151.2,
+   "prev_price": 189.0,
    "target_price": 120.0,
-   "min_7d": 151.2,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 189.0,
+   "min_7d_date": "2026-12-05",
    "min_30d": 151.2,
    "min_30d_date": "2026-11-20",
    "min_all": 151.2,
@@ -16351,23 +16393,19 @@ window.RADAR_DATA = {
    "median_all": 189.0,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 25.00000000000001,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 25.00000000000001,
    "discount_vs_typical": 0.0,
    "weekly_change": 25.00000000000001,
-   "volatility_pct": 6.519780320435249,
-   "trend": "bajando (-10.2%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 96,
+   "volatility_pct": 6.488842404738271,
+   "trend": "bajando (-5.1%/sem)",
+   "best_weekday": "Miercoles",
+   "history_days": 97,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-06",
-     189.0
-    ],
     [
      "2026-08-07",
      189.0
@@ -16723,6 +16761,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      189.0
+    ],
+    [
+     "2026-12-06",
+     189.0
     ]
    ]
   },
@@ -16734,10 +16776,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71Y+TdorSgL._AC_SX320_.jpg",
    "variant": "Green / Silver",
    "price": 354.68,
-   "prev_price": 344.33,
+   "prev_price": 354.68,
    "target_price": 120.0,
-   "min_7d": 344.33,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 354.68,
+   "min_7d_date": "2026-12-05",
    "min_30d": 339.18,
    "min_30d_date": "2026-11-13",
    "min_all": 140.69,
@@ -16746,23 +16788,19 @@ window.RADAR_DATA = {
    "median_all": 140.7,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 3.005837423401976,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 152.10036249911155,
    "discount_vs_typical": -152.08244491826582,
    "weekly_change": 3.005837423401976,
-   "volatility_pct": 43.067389686336185,
-   "trend": "estable",
+   "volatility_pct": 43.211923805378696,
+   "trend": "subiendo (+1.8%/sem)",
    "best_weekday": "Jueves",
-   "history_days": 95,
+   "history_days": 96,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-04",
-     140.7
-    ],
     [
      "2026-08-06",
      140.7
@@ -17118,6 +17156,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      354.68
+    ],
+    [
+     "2026-12-06",
+     354.68
     ]
    ]
   },
@@ -17129,10 +17171,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71E6AZgi2yL._AC_SX320_.jpg",
    "variant": "Black/Leather Bracelet Gift Set",
    "price": 160.65,
-   "prev_price": 133.0,
+   "prev_price": 160.65,
    "target_price": 110.0,
-   "min_7d": 133.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 160.65,
+   "min_7d_date": "2026-12-05",
    "min_30d": 133.0,
    "min_30d_date": "2026-11-14",
    "min_all": 124.79,
@@ -17141,23 +17183,19 @@ window.RADAR_DATA = {
    "median_all": 160.65,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 20.78947368421053,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 28.736276945268045,
    "discount_vs_typical": 0.0,
    "weekly_change": 20.78947368421053,
-   "volatility_pct": 18.981995090828025,
-   "trend": "bajando (-14.2%/sem)",
+   "volatility_pct": 18.895928699478322,
+   "trend": "bajando (-6.6%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 95,
+   "history_days": 96,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-04",
-     132.9
-    ],
     [
      "2026-08-06",
      132.9
@@ -17513,6 +17551,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      160.65
+    ],
+    [
+     "2026-12-06",
+     160.65
     ]
    ]
   },
@@ -17524,35 +17566,31 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/81AgSbY8L8L._AC_SX320_.jpg",
    "variant": "Silver/Blue Chrono",
    "price": 168.3,
-   "prev_price": 99.0,
+   "prev_price": 168.3,
    "target_price": 100.0,
-   "min_7d": 99.0,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 168.3,
+   "min_7d_date": "2026-12-05",
    "min_30d": 99.0,
    "min_30d_date": "2026-11-21",
    "min_all": 99.0,
    "min_all_date": "2026-11-21",
    "max_all": 225.0,
-   "median_all": 155.15,
+   "median_all": 161.72500000000002,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 70.0,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 70.0,
-   "discount_vs_typical": -8.475668707702228,
+   "discount_vs_typical": -4.065543360643059,
    "weekly_change": 70.0,
-   "volatility_pct": 23.065607282010948,
-   "trend": "bajando (-44.8%/sem)",
+   "volatility_pct": 22.961757447973714,
+   "trend": "bajando (-31.6%/sem)",
    "best_weekday": "Domingo",
-   "history_days": 93,
+   "history_days": 94,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-01",
-     191.4
-    ],
     [
      "2026-08-02",
      191.4
@@ -17908,6 +17946,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      168.3
+    ],
+    [
+     "2026-12-06",
+     168.3
     ]
    ]
   },
@@ -17918,36 +17960,32 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/818ddFf1NxL._AC_SX320_.jpg",
    "variant": "Silver-Tone Bracelet & Black Dial",
-   "price": 191.79,
-   "prev_price": 166.52,
+   "price": 191.78,
+   "prev_price": 191.79,
    "target_price": 100.0,
-   "min_7d": 191.79,
-   "min_7d_date": "2026-12-05",
+   "min_7d": 191.78,
+   "min_7d_date": "2026-12-06",
    "min_30d": 166.52,
    "min_30d_date": "2026-11-24",
    "min_all": 166.52,
    "min_all_date": "2026-11-24",
    "max_all": 259.0,
-   "median_all": 196.83,
+   "median_all": 196.79500000000002,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 15.175354311794367,
-   "pct_vs_min_all": 15.175354311794367,
-   "discount_vs_typical": 2.5605852766346695,
-   "weekly_change": 15.175354311794367,
-   "volatility_pct": 13.72142511766482,
-   "trend": "bajando (-9.4%/sem)",
+   "pct_vs_prev": -0.005214036185406385,
+   "pct_vs_min_all": 15.16934902714388,
+   "discount_vs_typical": 2.548337102060527,
+   "weekly_change": -0.005214036185406385,
+   "volatility_pct": 13.683214542585942,
+   "trend": "bajando (-9.7%/sem)",
    "best_weekday": "Martes",
-   "history_days": 93,
+   "history_days": 94,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-01",
-     195.95
-    ],
     [
      "2026-08-02",
      195.95
@@ -18303,6 +18341,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      191.79
+    ],
+    [
+     "2026-12-06",
+     191.78
     ]
    ]
   },
@@ -18319,7 +18361,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 225.75,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 193.48,
    "min_all_date": "2026-08-20",
    "max_all": 375.0,
@@ -18676,36 +18718,32 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/81cfp4YcCtL._AC_SX320_.jpg",
    "variant": "Blue Leather/Black",
-   "price": 131.53,
-   "prev_price": 73.12,
+   "price": 133.98,
+   "prev_price": 131.53,
    "target_price": 95.0,
-   "min_7d": 73.12,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 131.53,
+   "min_7d_date": "2026-12-05",
    "min_30d": 73.12,
    "min_30d_date": "2026-11-20",
    "min_all": 73.12,
    "min_all_date": "2026-11-20",
-   "max_all": 131.53,
-   "median_all": 102.8,
+   "max_all": 133.98,
+   "median_all": 103.0,
    "list_price": 180.0,
-   "amazon_discount": 27.0,
-   "pct_vs_prev": 79.8823851203501,
-   "pct_vs_min_all": 79.8823851203501,
-   "discount_vs_typical": -27.947470817120628,
-   "weekly_change": 79.8823851203501,
-   "volatility_pct": 12.567108987680001,
-   "trend": "bajando (-15.5%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 94,
+   "amazon_discount": 26.0,
+   "pct_vs_prev": 1.8626929217668886,
+   "pct_vs_min_all": 83.23304157549232,
+   "discount_vs_typical": -30.077669902912614,
+   "weekly_change": 83.23304157549232,
+   "volatility_pct": 12.813890867175983,
+   "trend": "bajando (-4.0%/sem)",
+   "best_weekday": "Viernes",
+   "history_days": 95,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
    "recommendation": "ESPERAR",
    "history": [
-    [
-     "2026-08-02",
-     119.95
-    ],
     [
      "2026-08-04",
      120.31
@@ -19061,6 +19099,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      131.53
+    ],
+    [
+     "2026-12-06",
+     133.98
     ]
    ]
   },
@@ -19077,7 +19119,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 371.25,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 332.5,
    "min_all_date": "2026-07-31",
    "max_all": 396.0,
@@ -19394,27 +19436,27 @@ window.RADAR_DATA = {
    "category": "",
    "image": "https://m.media-amazon.com/images/I/71GGKKgmRlL._AC_SX320_.jpg",
    "variant": "32MM / Gold/Silver/Gold",
-   "price": 102.07,
-   "prev_price": 91.96,
+   "price": 109.75,
+   "prev_price": 102.07,
    "target_price": 90.0,
-   "min_7d": 91.96,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 102.07,
+   "min_7d_date": "2026-12-05",
    "min_30d": 91.35,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 89.9,
    "min_all_date": "2026-09-12",
    "max_all": 129.98,
    "median_all": 91.96,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 10.993910395824273,
-   "pct_vs_min_all": 13.537263626251375,
-   "discount_vs_typical": -10.993910395824273,
-   "weekly_change": 10.993910395824273,
-   "volatility_pct": 12.661935769168409,
-   "trend": "bajando (-4.1%/sem)",
-   "best_weekday": "Domingo",
-   "history_days": 80,
+   "pct_vs_prev": 7.524248065053402,
+   "pct_vs_min_all": 22.080088987764174,
+   "discount_vs_typical": -19.345367551109184,
+   "weekly_change": 19.345367551109184,
+   "volatility_pct": 12.597544559330176,
+   "trend": "bajando (-3.1%/sem)",
+   "best_weekday": "Sabado",
+   "history_days": 81,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
@@ -19739,6 +19781,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      102.07
+    ],
+    [
+     "2026-12-06",
+     109.75
     ]
    ]
   },
@@ -19755,7 +19801,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 230.0,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 135.01,
    "min_all_date": "2026-10-23",
    "max_all": 237.33,
@@ -19914,7 +19960,7 @@ window.RADAR_DATA = {
    "min_7d": null,
    "min_7d_date": "",
    "min_30d": 230.0,
-   "min_30d_date": "2026-11-06",
+   "min_30d_date": "2026-11-07",
    "min_all": 135.01,
    "min_all_date": "2026-10-23",
    "max_all": 237.33,
@@ -20166,10 +20212,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/71YvooqyrpL._AC_SX320_.jpg",
    "variant": "Silver Tone / Maquina",
    "price": 414.07,
-   "prev_price": 399.99,
+   "prev_price": 414.07,
    "target_price": 120.0,
-   "min_7d": 399.99,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 414.07,
+   "min_7d_date": "2026-12-05",
    "min_30d": 361.92,
    "min_30d_date": "2026-11-24",
    "min_all": 361.92,
@@ -20178,14 +20224,14 @@ window.RADAR_DATA = {
    "median_all": 399.98,
    "list_price": null,
    "amazon_discount": null,
-   "pct_vs_prev": 3.520088002200051,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 14.40926171529619,
    "discount_vs_typical": -3.522676133806684,
    "weekly_change": 3.520088002200051,
-   "volatility_pct": 4.225630844965379,
-   "trend": "subiendo (+3.3%/sem)",
+   "volatility_pct": 4.4186645030989435,
+   "trend": "subiendo (+4.0%/sem)",
    "best_weekday": "-",
-   "history_days": 13,
+   "history_days": 14,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
@@ -20242,6 +20288,10 @@ window.RADAR_DATA = {
     [
      "2026-12-05",
      414.07
+    ],
+    [
+     "2026-12-06",
+     414.07
     ]
    ]
   },
@@ -20253,10 +20303,10 @@ window.RADAR_DATA = {
    "image": "https://m.media-amazon.com/images/I/81OQymqYPxL._AC_SX320_.jpg",
    "variant": "",
    "price": 361.04,
-   "prev_price": 344.23,
+   "prev_price": 361.04,
    "target_price": 150.0,
-   "min_7d": 344.23,
-   "min_7d_date": "2026-11-29",
+   "min_7d": 361.04,
+   "min_7d_date": "2026-12-05",
    "min_30d": 330.6,
    "min_30d_date": "2026-11-24",
    "min_all": 330.6,
@@ -20265,14 +20315,14 @@ window.RADAR_DATA = {
    "median_all": 361.04,
    "list_price": 675.0,
    "amazon_discount": 47.0,
-   "pct_vs_prev": 4.883362867849985,
+   "pct_vs_prev": 0.0,
    "pct_vs_min_all": 9.207501512401693,
    "discount_vs_typical": 0.0,
-   "weekly_change": 3.854562190772073,
-   "volatility_pct": 6.399113974098913,
-   "trend": "bajando (-8.5%/sem)",
+   "weekly_change": 4.883362867849985,
+   "volatility_pct": 6.174036911573034,
+   "trend": "bajando (-7.0%/sem)",
    "best_weekday": "-",
-   "history_days": 13,
+   "history_days": 14,
    "at_all_time_low": false,
    "triggered": [],
    "score": 0,
@@ -20328,6 +20378,10 @@ window.RADAR_DATA = {
     ],
     [
      "2026-12-05",
+     361.04
+    ],
+    [
+     "2026-12-06",
      361.04
     ]
    ]
